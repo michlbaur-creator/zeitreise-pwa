@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-export function SiteFooter() {
+export function SiteFooter({ showVoiceCredit = false }: { showVoiceCredit?: boolean }) {
   return (
     <footer className="site-footer">
       <nav className="site-footer-portals" aria-label="Weitere Mibaso-Angebote">
@@ -16,6 +16,12 @@ export function SiteFooter() {
         </nav>
       </div>
       <div className="site-footer-copy">
+        {showVoiceCredit && (
+          <>
+            Erzählerstimme von Michael Baur · mit KI nachgebildet
+            <br />
+          </>
+        )}
         © 2026 Michael Baur · Kontakt:{" "}
         <a href="mailto:mibaur@me.com">mibaur@me.com</a>
       </div>
