@@ -11,14 +11,14 @@ export const narrationVoice = {
 } as const;
 
 export const michaNarrationVoice = {
-  provider: "Originalaufnahme",
-  model: "persönlich eingesprochen",
+  provider: "Fish Audio",
+  model: "s3-pro-free",
   voice: "micha",
   displayName: "Micha",
   displayLabel: "Micha",
   character: "Persönlich · warm und natürlich",
   language: "Deutsch",
-  disclosure: "persönlich eingesprochen",
+  disclosure: "KI-generiert mit Michas eigener geklonter Stimme",
   direction:
     "Natürlich, freundlich und humorvoll. Direkte Du-Ansprache mit persönlichen Betonungen und Sprechpausen.",
 } as const;
@@ -29,28 +29,28 @@ export function narrationVoiceForScene(sceneId: number) {
 }
 
 export const narrationTracks: Record<number, string> = {
-  1: "/assets/episode1/scene01/sprecher-micha-v1.m4a",
-  2: "/assets/episode1/scene02/sprecher-micha-v1.m4a",
-  3: "/assets/episode1/scene03/sprecher-micha-v1.m4a",
-  4: "/assets/episode1/scene04/sprecher-micha-v1.m4a",
-  5: "/assets/episode1/scene05/sprecher-micha-v1.m4a",
-  6: "/assets/episode1/scene06/sprecher-micha-v1.m4a",
-  7: "/assets/episode1/scene07/sprecher-micha-v1.m4a",
-  8: "/assets/episode1/scene08/sprecher-micha-v1.m4a",
-  9: "/assets/episode1/scene09/sprecher-micha-v1.m4a",
-  10: "/assets/episode1/scene10/sprecher-micha-v1.m4a",
-  11: "/assets/episode1/scene11/sprecher-micha-v1.m4a",
-  12: "/assets/episode1/scene12/sprecher-micha-v1.m4a",
-  13: "/assets/episode1/scene13/sprecher-micha-v1.m4a",
-  14: "/assets/episode1/scene14/sprecher-micha-v1.m4a",
-  15: "/assets/episode1/scene15/sprecher-micha-v1.m4a",
-  16: "/assets/episode1/scene16/sprecher-micha-v1.m4a",
-  17: "/assets/episode1/scene17/sprecher-micha-v1.m4a",
-  18: "/assets/episode1/scene18/sprecher-micha-v1.m4a",
-  19: "/assets/episode1/scene19/sprecher-micha-v1.m4a",
-  20: "/assets/episode1/scene20/sprecher-micha-v1.m4a",
-  21: "/assets/episode1/scene21/sprecher-micha-v1.m4a",
-  22: "/assets/episode1/scene22/sprecher-micha-v1.m4a",
+  1: "/assets/fish-micha-v1/E01_S01.mp3",
+  2: "/assets/fish-micha-v1/E01_S02.mp3",
+  3: "/assets/fish-micha-v1/E01_S03.mp3",
+  4: "/assets/fish-micha-v1/E01_S04.mp3",
+  5: "/assets/fish-micha-v1/E01_S05.mp3",
+  6: "/assets/fish-micha-v1/E01_S06.mp3",
+  7: "/assets/fish-micha-v1/E01_S07.mp3",
+  8: "/assets/fish-micha-v1/E01_S08.mp3",
+  9: "/assets/fish-micha-v1/E01_S09.mp3",
+  10: "/assets/fish-micha-v1/E01_S10.mp3",
+  11: "/assets/fish-micha-v1/E01_S11.mp3",
+  12: "/assets/fish-micha-v1/E01_S12.mp3",
+  13: "/assets/fish-micha-v1/E01_S13.mp3",
+  14: "/assets/fish-micha-v1/E01_S14.mp3",
+  15: "/assets/fish-micha-v1/E01_S15.mp3",
+  16: "/assets/fish-micha-v1/E01_S16.mp3",
+  17: "/assets/fish-micha-v1/E01_S17.mp3",
+  18: "/assets/fish-micha-v1/E01_S18.mp3",
+  19: "/assets/fish-micha-v1/E01_S19.mp3",
+  20: "/assets/fish-micha-v1/E01_S20.mp3",
+  21: "/assets/fish-micha-v1/E01_S21.mp3",
+  22: "/assets/fish-micha-v1/E01_S22.mp3",
 };
 
 export const humanNarrationSamples = {

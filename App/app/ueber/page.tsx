@@ -61,7 +61,7 @@ export default function AboutPage() {
           </p>
           <p>
             Bei der Entwicklung helfen mir moderne KI-Werkzeuge. Die fachliche
-            Auswahl, die Texte, viele Sprecheraufnahmen und die redaktionellen
+            Auswahl, die Texte, die zugrunde liegende Stimme und die redaktionellen
             Entscheidungen bleiben dabei meine Aufgabe. Fehler können trotzdem
             vorkommen; Hinweise und Rückmeldungen sind deshalb willkommen.
           </p>

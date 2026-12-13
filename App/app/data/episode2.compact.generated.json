@@ -3,8 +3,8 @@
     "id": 1,
     "title": "Der nächste Zeitsprung",
     "timeLabel": "Vor etwa 60 bis 55 Millionen Jahren",
-    "duration": 53.162667,
-    "durationLabel": "ca. 53 Sekunden",
+    "duration": 42.292208,
+    "durationLabel": "ca. 42 Sekunden",
     "function": "Vom Überleben nach dem Asteroideneinschlag direkt in die Baumkronen; die neue Episode verspricht eine Spurensuche statt einer Aufstiegsleiter.",
     "background": "Zeitfelsen, Säugetier-Übergang sowie Baumkronenbilder aus den bisherigen Szenen 1 und 2.",
     "camera": [
@@ -33,7 +33,7 @@
       "leises Knacken von Zweigen"
     ],
     "speaker": "Unsere erste Reise endete bei einem kleinen Säugetier. Genau dort geht es weiter. Wälder breiten sich aus, und in den Baumkronen werden Greifhände, gutes räumliches Sehen und ein sicherer Gleichgewichtssinn äußerst praktisch. Wer hier daneben greift, bekommt schließlich keine zweite Probe. Doch halt: Dieses Tier ist nicht einfach ‚der erste Mensch‘. So bequem macht es uns die Evolution nicht. Vor uns liegt kein gerader Weg, sondern ein gewaltiger Stammbaum – mit vielen Ästen, überraschenden Abzweigungen und einigen Verwandten, von denen nur noch Zähne und Knochen übrig sind. Willkommen bei der Spurensuche nach uns selbst.",
-    "audioPath": "/assets/episode2/audio/sprecher-szene-01-v1.m4a",
+    "audioPath": "/assets/fish-micha-v1/E02_S01.mp3",
     "hotspots": [
       {
         "label": "Hotspot 1",
@@ -64,8 +64,8 @@
     "id": 2,
     "title": "Die Welt der Primaten",
     "timeLabel": "Vor etwa 55 bis 10 Millionen Jahren",
-    "duration": 58.368,
-    "durationLabel": "ca. 58 Sekunden",
+    "duration": 43.781208,
+    "durationLabel": "ca. 44 Sekunden",
     "function": "Aus den Anpassungen an das Baumleben entsteht eine enorme Primaten- und Menschenaffenvielfalt – ohne bevorzugten Hauptzweig.",
     "background": "Baumkronen, Primatengruppe und Miozän-Landschaft aus den bisherigen Szenen 2 und 3.",
     "camera": [
@@ -93,7 +93,7 @@
       "Wind in hohen Kronen"
     ],
     "speaker": "In den Bäumen zählt jeder Griff. Viele frühe Primaten besitzen deshalb bewegliche Hände und Füße, empfindliche Fingerspitzen und nach vorn gerichtete Augen. Eine Art eingebautes Abstandsmessgerät – nur ohne Batterieanzeige. Millionen Jahre später ist aus dieser Verwandtschaft eine erstaunliche Vielfalt geworden. In Afrika, Asien und Europa leben zahlreiche Menschenaffen: manche klettern, manche bewegen sich häufiger am Boden, viele verschwinden wieder. Keiner trägt ein Schild mit der Aufschrift ‚Hier entlang zum Menschen‘. Unsere Linie ist nur ein Zweig unter vielen. Evolution verteilt keine Pokale. Sie probiert aus – und behält, was gerade funktioniert.",
-    "audioPath": "/assets/episode2/audio/sprecher-szene-02-v1.m4a",
+    "audioPath": "/assets/fish-micha-v1/E02_S02.mp3",
     "hotspots": [
       {
         "label": "Hotspot 1",
@@ -124,8 +124,8 @@
     "id": 3,
     "title": "Getrennte Wege",
     "timeLabel": "Vor ungefähr 10 bis 6 Millionen Jahren",
-    "duration": 49.664,
-    "durationLabel": "ca. 50 Sekunden",
+    "duration": 44.303667,
+    "durationLabel": "ca. 44 Sekunden",
     "function": "Wechselnde afrikanische Lebensräume rahmen die Trennung der Linien von Menschen sowie Schimpansen und Bonobos.",
     "background": "Landschaftsmosaik und verzweigter Stammbaum aus den bisherigen Szenen 4 und 5.",
     "camera": [
@@ -151,7 +151,7 @@
       "sehr dezenter tiefer Übergangston"
     ],
     "speaker": "Afrika wird jetzt zum Mosaik aus Wald, Buschland, Flussufern und offenen Flächen. Lebensräume verändern sich – und ihre Bewohner verändern sich mit. In dieser Zeit trennen sich auch die Wege unserer Vorfahren und der Vorfahren heutiger Schimpansen und Bonobos. Wichtig: Wir stammen nicht von den heutigen Schimpansen ab. Wir teilen mit ihnen einen älteren gemeinsamen Vorfahren. Wie der aussah, wissen wir nicht; Familienfotos waren damals noch erstaunlich selten. Von nun an entwickeln sich mehrere Linien gleichzeitig weiter. Keine führt von ‚primitiv‘ zu ‚fortschrittlich‘. Es sind einfach verschiedene Familiengeschichten – und unsere beginnt gerade erst interessant zu werden.",
-    "audioPath": "/assets/episode2/audio/sprecher-szene-03-v1.m4a",
+    "audioPath": "/assets/fish-micha-v1/E02_S03.mp3",
     "hotspots": [
       {
         "label": "Hotspot 1",
@@ -182,8 +182,8 @@
     "id": 4,
     "title": "Der rätselhafte Gang auf zwei Beinen",
     "timeLabel": "Vor etwa 7 bis 4,4 Millionen Jahren",
-    "duration": 53.077333,
-    "durationLabel": "ca. 53 Sekunden",
+    "duration": 41.87425,
+    "durationLabel": "ca. 42 Sekunden",
     "function": "Sahelanthropus und Ardi zeigen gemeinsam: Zweibeinigkeit entstand schrittweise und lange neben dem Klettern.",
     "background": "Sahelanthropus-Landschaft, Ardi-Bild und vorhandene Skelett- beziehungsweise Gang-Overlays.",
     "camera": [
@@ -209,7 +209,7 @@
       "Rinde und Schritte"
     ],
     "speaker": "Die nächste Spur steckt in ein paar sehr alten Knochen. Bei Sahelanthropus sprechen neue Untersuchungen dafür, dass er sich vor rund sieben Millionen Jahren zumindest zeitweise auf zwei Beinen bewegte. Einige Millionen Jahre später zeigt Ardi eine verblüffende Mischung: Ihr Becken passt zum aufrechten Gehen, ihr großer Zeh kann noch kräftig zugreifen. Praktisch, wenn der Boden interessant ist, der nächste Baum aber sicherer wirkt. Die Aktenlage bleibt dünn, doch eine Botschaft ist klar: Zweibeinigkeit wurde nicht an einem Dienstag fertig erfunden. Sie entstand Schritt für Schritt – während das Klettern noch lange zum Programm gehörte.",
-    "audioPath": "/assets/episode2/audio/sprecher-szene-04-v1.m4a",
+    "audioPath": "/assets/fish-micha-v1/E02_S04.mp3",
     "hotspots": [
       {
         "label": "Hotspot 1",
@@ -240,8 +240,8 @@
     "id": 5,
     "title": "Lucy und die Spuren in der Asche",
     "timeLabel": "Vor etwa 3,6 bis 3,2 Millionen Jahren",
-    "duration": 62.464,
-    "durationLabel": "ca. 62 Sekunden",
+    "duration": 44.956708,
+    "durationLabel": "ca. 45 Sekunden",
     "function": "Fußspuren und Skelett werden zu zwei sich ergänzenden Zeugen für aufrechtes Gehen und fortbestehendes Klettern.",
     "background": "Laetoli-Spuren und Lucy-Bild; beide Motive können in einer ruhigen Überblendung verbunden werden.",
     "camera": [
@@ -268,7 +268,7 @@
       "Früchte und Zweige"
     ],
     "speaker": "Jetzt melden sich zwei Zeugen. Der erste hinterlässt vor 3,6 Millionen Jahren Fußspuren in feuchter Vulkanasche von Laetoli. Ferse, Fußgewölbe, großer Zeh: Hier geht jemand aufrecht. Wer genau, bleibt offen – wahrscheinlich Australopithecus afarensis. Der zweite Zeuge heißt Lucy. Ihr Skelett zeigt ebenfalls regelmäßiges Gehen auf zwei Beinen. Lange Arme und gebogene Finger verraten aber: Klettern war weiterhin nützlich. Und ihr Gehirn ist deutlich kleiner als unseres. Erst kamen also die aufrechten Schritte, viel später das große Gehirn. Die Evolution hält sich offenbar nicht an die Reihenfolge, die wir für logisch halten.",
-    "audioPath": "/assets/episode2/audio/sprecher-szene-05-v1.m4a",
+    "audioPath": "/assets/fish-micha-v1/E02_S05.mp3",
     "hotspots": [
       {
         "label": "Hotspot 1",
@@ -299,8 +299,8 @@
     "id": 6,
     "title": "Der Stein, der alles durcheinanderbringt",
     "timeLabel": "Früheste bekannte Funde vor etwa 3,3 Millionen Jahren",
-    "duration": 58.282667,
-    "durationLabel": "ca. 58 Sekunden",
+    "duration": 44.329792,
+    "durationLabel": "ca. 44 Sekunden",
     "function": "Erster großer Erkenntnismoment: Ein Werkzeugfund ist älter als die frühesten sicheren Homo-Fossilien und entlarvt die einfache Fortschrittsgeschichte.",
     "background": "Vollständiges Werkzeugbild und Schlaganimation der bisherigen Szene 10.",
     "camera": [
@@ -319,7 +319,7 @@
       "kurzer tiefer Zeitklang beim Mittelübergang"
     ],
     "speaker": "Ein Schlag – und plötzlich stimmt die vertraute Geschichte nicht mehr. In Lomekwi liegen bearbeitete Steine, rund 3,3 Millionen Jahre alt. Das Problem: Sie sind älter als die frühesten sicher bekannten Fossilien der Gattung Homo. Wer hat sie hergestellt? Vielleicht eine Australopithecus-Art, vielleicht eine andere Homininenform. Der Erfinder hat seinen Namen leider nicht in den Stein geritzt. Sicher ist nur: Jemand wählte Material aus, hielt es fest und veränderte es mit wiederholten Schlägen. Das wirkt grob, verlangt aber Planung und Übung. Werkzeugtechnik begann offenbar, bevor unsere eigene Gattung überhaupt eindeutig auf der Bühne stand.",
-    "audioPath": "/assets/episode2/audio/sprecher-szene-06-v1.m4a",
+    "audioPath": "/assets/fish-micha-v1/E02_S06.mp3",
     "hotspots": [
       {
         "label": "Hotspot 1",
@@ -350,8 +350,8 @@
     "id": 7,
     "title": "Homo kommt in Bewegung",
     "timeLabel": "Seit etwa 2,8 Millionen Jahren",
-    "duration": 53.930667,
-    "durationLabel": "ca. 54 Sekunden",
+    "duration": 45.583667,
+    "durationLabel": "ca. 46 Sekunden",
     "function": "Die unscharfen Anfänge der Gattung Homo führen direkt zu Homo erectus und einem Körper für weite Wege.",
     "background": "Fossil- und Gruppenbild der bisherigen Szene 11 sowie Homo-erectus-Landschaft aus Szene 12.",
     "camera": [
@@ -378,7 +378,7 @@
       "ferne Tiere"
     ],
     "speaker": "Mit der Gattung Homo beginnt kein sauber beschriftetes neues Kapitel. Der älteste Kiefer, den Forschende zu Homo stellen, ist etwa 2,8 Millionen Jahre alt. Doch Zähne, Hände, Gehirn und Körper verändern sich nicht im Gleichschritt – die Evolution führt offenbar keine ordentliche Checkliste. Später erscheint Homo erectus: längere Beine, kürzere Arme, ein Körper für weite Strecken. Sein Gehirn ist größer als bei früheren Homininen, aber entscheidend ist das Zusammenspiel aus Körper, Werkzeugen, Nahrung, Lernen und Gruppe. Kein einzelnes Merkmal macht plötzlich den Menschen. Doch zusammen bringen diese Veränderungen unsere Verwandten weit voran – im wahrsten Sinne des Wortes.",
-    "audioPath": "/assets/episode2/audio/sprecher-szene-07-v1.m4a",
+    "audioPath": "/assets/fish-micha-v1/E02_S07.mp3",
     "hotspots": [
       {
         "label": "Hotspot 1",
@@ -409,8 +409,8 @@
     "id": 8,
     "title": "Die erste große Reise",
     "timeLabel": "Vor etwa 1,85 bis 1,7 Millionen Jahren",
-    "duration": 55.210667,
-    "durationLabel": "ca. 55 Sekunden",
+    "duration": 43.284875,
+    "durationLabel": "ca. 43 Sekunden",
     "function": "Großer Mittelübergang: Frühe Menschen verlassen Afrika nicht als Expedition, sondern generationenweise entlang günstiger Lebensräume.",
     "background": "Das vorhandene Wanderungsbild aus Szene 13; anschließend ruhige Kartenbewegung als Mittelübergang.",
     "camera": [
@@ -429,7 +429,7 @@
       "Steinschläge sehr sparsam"
     ],
     "speaker": "Vor ungefähr 1,8 Millionen Jahren tauchen frühe Menschen außerhalb Afrikas auf. In Dmanisi, im heutigen Georgien, leben kleine Gruppen zwischen Grasland, Wald und Bergen. Später reichen Spuren bis weit nach Ostasien. Das war wahrscheinlich keine große Expedition mit Reiseleiter und festem Ziel. Generation für Generation folgten Menschen Wasser, Nahrung und günstigen Lebensräumen. Manche Wege endeten, andere führten weiter. Auf unserer Karte sieht das nach einer gewaltigen Wanderung aus. Für jeden Einzelnen war es vermutlich nur der nächste erreichbare Ort – und die uralte Frage: Gibt es dort vorne vielleicht etwas zu essen?",
-    "audioPath": "/assets/episode2/audio/sprecher-szene-08-v1.m4a",
+    "audioPath": "/assets/fish-micha-v1/E02_S08.mp3",
     "hotspots": [
       {
         "label": "Hotspot 1",
@@ -460,8 +460,8 @@
     "id": 9,
     "title": "Feuer verändert den Alltag",
     "timeLabel": "Sicher kontrollierte Feuerstellen spätestens vor etwa 790.000 Jahren",
-    "duration": 43.178667,
-    "durationLabel": "ca. 43 Sekunden",
+    "duration": 39.131417,
+    "durationLabel": "ca. 39 Sekunden",
     "function": "Feuer wird als Bündel mehrerer Veränderungen erzählt: Nahrung, Schutz, Licht und sozialer Treffpunkt.",
     "background": "Feuerbild und vorhandene Flammen-, Rauch- und Lichtbewegungen der bisherigen Szene 14.",
     "camera": [
@@ -480,7 +480,7 @@
       "ferne nachtaktive Tiere"
     ],
     "speaker": "Feuer ist Wärme, Licht und Schutz. Es macht manche Nahrung leichter verdaulich und schafft einen Ort, an dem eine Gruppe zusammenkommt. Vermutlich ist es auch der erste Treffpunkt, an dem alle behaupten, jemand anderes solle Holz nachlegen. Sicher kontrollierte Feuerstellen kennen wir spätestens vor etwa 790.000 Jahren. Es gibt ältere Brandspuren, doch ein schwarzer Fleck ist noch keine Küche – dort könnte auch ein Busch gebrannt haben. Entscheidend ist die wiederholte, kontrollierte Nutzung. Erst dann wird aus einer Flamme ein Werkzeug, das Nahrung, Sicherheit und wahrscheinlich auch das gemeinsame Lernen verändert.",
-    "audioPath": "/assets/episode2/audio/sprecher-szene-09-v1.m4a",
+    "audioPath": "/assets/fish-micha-v1/E02_S09.mp3",
     "hotspots": [
       {
         "label": "Hotspot 1",
@@ -511,8 +511,8 @@
     "id": 10,
     "title": "Eine Welt voller Menschenformen",
     "timeLabel": "Vor etwa 700.000 bis 300.000 Jahren",
-    "duration": 67.157333,
-    "durationLabel": "ca. 67 Sekunden",
+    "duration": 44.74775,
+    "durationLabel": "ca. 45 Sekunden",
     "function": "Ein großes Panorama ersetzt mehrere taxonomische Zwischenstationen und bereitet Neandertaler, Denisova und Homo sapiens vor.",
     "background": "Panoramabild und verzweigte Linien der bisherigen Szene 15.",
     "camera": [
@@ -530,7 +530,7 @@
       "Wasser oder Schnee je Region"
     ],
     "speaker": "Je näher wir unserer Gegenwart kommen, desto voller wird die Welt der Menschenformen. Populationen leben in Afrika, Europa und Asien. Sie trennen sich, verändern sich und begegnen sich später wieder. Früher ordnete man viele Fossilien gern in eine saubere Reihe – schön übersichtlich, nur wahrscheinlich falsch. Heute sieht der Stammbaum eher wie ein Gebüsch aus. Manche Funde passen zu keiner Art ganz eindeutig, und selbst Fachleute beschriften dieselbe Schublade unterschiedlich. Das liegt nicht daran, dass die Evolution unordentlich gearbeitet hätte. Die Schubladen stammen von uns. Sicher ist: Mehrere Menschenformen leben lange gleichzeitig. Unsere Bühne wird jetzt ziemlich voll.",
-    "audioPath": "/assets/episode2/audio/sprecher-szene-10-v1.m4a",
+    "audioPath": "/assets/fish-micha-v1/E02_S10.mp3",
     "hotspots": [
       {
         "label": "Hotspot 1",
@@ -561,8 +561,8 @@
     "id": 11,
     "title": "Die Neandertaler",
     "timeLabel": "Vor etwa 400.000 bis 40.000 Jahren",
-    "duration": 66.645333,
-    "durationLabel": "ca. 67 Sekunden",
+    "duration": 42.109375,
+    "durationLabel": "ca. 42 Sekunden",
     "function": "Das Klischee vom groben Höhlenmenschen wird durch Können, Anpassung und Fürsorge ersetzt.",
     "background": "Neandertaler-Lager und Tätigkeiten der bisherigen Szene 16.",
     "camera": [
@@ -581,7 +581,7 @@
       "ruhige Stimmen ohne erfundene Sprache"
     ],
     "speaker": "Neandertaler sind keine unbeholfenen Vorstufen von uns – und keine Statisten, die nur auf unseren Auftritt warten. Hunderttausende Jahre leben sie in Europa und Westasien, stellen anspruchsvolle Werkzeuge her, nutzen Feuer und kümmern sich offenbar um verletzte oder kranke Gruppenmitglieder. Ihr kräftiger Körper passt gut zu kalten Bedingungen. Wer im eiszeitlichen Europa lebt, kann schließlich nicht einfach die Heizung höher drehen. Ihre Kulturen verändern sich über Zeit und Raum. Neandertaler sind ein eigener, erfolgreicher Menschenzweig. Und völlig getrennt von uns waren sie ebenfalls nicht. Davon tragen viele Menschen heute noch kleine Spuren im eigenen Erbgut.",
-    "audioPath": "/assets/episode2/audio/sprecher-szene-11-v1.m4a",
+    "audioPath": "/assets/fish-micha-v1/E02_S11.mp3",
     "hotspots": [
       {
         "label": "Hotspot 1",
@@ -612,8 +612,8 @@
     "id": 12,
     "title": "Denisova – eine Menschenlinie aus einer Schachtel",
     "timeLabel": "Vor mehreren hunderttausend bis vor mindestens etwa 50.000 Jahren",
-    "duration": 58.026667,
-    "durationLabel": "ca. 58 Sekunden",
+    "duration": 47.072625,
+    "durationLabel": "ca. 47 Sekunden",
     "function": "Die Spurensuche erreicht ihren stärksten Detektivmoment: DNA und Proteine machen aus wenigen Resten eine weit verbreitete Menschenlinie.",
     "background": "Fingerknochen, Zahn, Harbin-Schädel und Molekül-Overlays der bisherigen Szene 17.",
     "camera": [
@@ -633,7 +633,7 @@
       "ruhiger Entdeckungston"
     ],
     "speaker": "Manchmal passt eine ganze Menschenlinie in eine winzige Schachtel. Denisova-Menschen wurden zuerst durch DNA aus einem kleinen Fingerknochen erkannt – weniger Material, als man für ein ordentliches Puzzle erwarten würde. Lange kannten wir fast nur Zähne und Bruchstücke. Seit 2025 liefern alte Proteine und Erbgut aus Zahnstein einen größeren Hinweis: Auch der mehr als 146.000 Jahre alte Harbin-Schädel gehört sehr wahrscheinlich zu dieser Linie. Das Bild wird klarer, bleibt aber lückenhaft. Genetische Spuren zeigen, dass Denisova-Populationen weit in Asien lebten und anderen Menschenformen begegneten. Hier erzählt die DNA eindeutig mehr als die Knochenkiste.",
-    "audioPath": "/assets/episode2/audio/sprecher-szene-12-v1.m4a",
+    "audioPath": "/assets/fish-micha-v1/E02_S12.mp3",
     "hotspots": [
       {
         "label": "Hotspot 1",
@@ -664,8 +664,8 @@
     "id": 13,
     "title": "Homo sapiens trifft Verwandte",
     "timeLabel": "Seit mindestens etwa 300.000 Jahren",
-    "duration": 66.986667,
-    "durationLabel": "ca. 67 Sekunden",
+    "duration": 50.8865,
+    "durationLabel": "ca. 51 Sekunden",
     "function": "Zweiter großer Erkenntnismoment: Unsere Art entsteht in einem afrikanischen Netzwerk und trifft später auf bereits lebende Menschenformen.",
     "background": "Afrika-Landschaft aus Szene 18, Wasserstellen-Begegnung aus Szene 19 sowie vorhandene DNA- und Verbindungslinien.",
     "camera": [
@@ -692,7 +692,7 @@
       "kurzer ruhiger Erkenntnisklang beim Quiz"
     ],
     "speaker": "Auch unsere eigene Art erscheint nicht plötzlich an einem einzigen Geburtsort. Rund 300.000 Jahre alte Fossilien aus Marokko und weitere Funde aus Afrika zeigen ein Netzwerk verschiedener Populationen. Homo sapiens entsteht Schritt für Schritt – eher aus vielen verbundenen Punkten als aus einer einzigen Wiege. Später breiten sich Gruppen weiter aus. Doch die Welt ist nicht leer: Sie treffen auf Neandertaler und Denisova-Populationen. Manche gehen einander vielleicht aus dem Weg, manche konkurrieren, manche bekommen gemeinsame Kinder. Was genau geschah, verrät kein Fossil. Das Erbgut heutiger Menschen beweist jedoch: Einige dieser Linien haben sich vermischt. Unsere Familiengeschichte ist also nicht nur verzweigt. An manchen Stellen wachsen die Zweige wieder zusammen.",
-    "audioPath": "/assets/episode2/audio/sprecher-szene-13-v1.m4a",
+    "audioPath": "/assets/fish-micha-v1/E02_S13.mp3",
     "hotspots": [
       {
         "label": "Hotspot 1",
@@ -723,8 +723,8 @@
     "id": 14,
     "title": "Eine Menschheit",
     "timeLabel": "Heute",
-    "duration": 56.576,
-    "durationLabel": "ca. 57 Sekunden",
+    "duration": 47.960792,
+    "durationLabel": "ca. 48 Sekunden",
     "function": "Ruhiges Finale am Zeitfelsen: gemeinsame Herkunft, reale Vielfalt und keine biologische Rangordnung.",
     "background": "Das neue Finale mit Kinderhand und Zeitfelsen bleibt vollständig erhalten.",
     "camera": [
@@ -744,7 +744,7 @@
       "zum Schluss wenige Sekunden natürliche Ruhe"
     ],
     "speaker": "Unsere Geschichte ist verzweigt, voller Seitenwege und Begegnungen. Viele Menschenformen leben lange gleichzeitig. Einige verschwinden, andere hinterlassen Spuren in unserem Erbgut. Heute gibt es nur noch eine Menschenart: Homo sapiens. Unsere sichtbare Vielfalt ist real und wertvoll, doch sie teilt uns nicht in biologische Menschenrassen. Dafür sind wir viel zu eng miteinander verwandt – selbst wenn Familienfeiern gelegentlich einen anderen Eindruck vermitteln. Letztlich stammen wir alle aus afrikanischen Populationen. Deine Hand liegt wieder auf dem Zeitfelsen. Die Spurensuche endet hier – vorerst. Denn was Menschen später mit ihrer Welt machen, ist ein neues Kapitel. Und wie du dir denken kannst, wird auch dieses nicht gerade kurz.",
-    "audioPath": "/assets/episode2/audio/sprecher-szene-14-v1.m4a",
+    "audioPath": "/assets/fish-micha-v1/E02_S14.mp3",
     "hotspots": [
       {
         "label": "Hotspot 1",

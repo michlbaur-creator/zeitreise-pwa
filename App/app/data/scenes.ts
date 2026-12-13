@@ -63,8 +63,8 @@ export const scenes: Scene[] = [
   {
     id: 1,
     title: "Die junge Erde",
-    duration: 33,
-    durationLabel: "ca. 33 Sekunden",
+    duration: 24.842417,
+    durationLabel: "ca. 25 Sekunden",
     timeLabel: "Vor mehr als 4 Milliarden Jahren",
     speaker:
       "Tadaa! Du landest auf der jungen Erde. Was ist das? Der Boden glüht, Vulkane husten Asche, und aus allen Ritzen dampft es. Meer? Wald? Kiosk? Fehlanzeige. Hier gibt es nur Feuer, Gestein und eine ziemlich ungemütliche Atmosphäre. Kaum zu glauben: Aus diesem chaotischen Glutball wird einmal dein Zuhause.",
@@ -121,8 +121,8 @@ export const scenes: Scene[] = [
   {
     id: 2,
     title: "Die Erde kühlt langsam ab",
-    duration: 30,
-    durationLabel: "ca. 30 Sekunden",
+    duration: 20.845708,
+    durationLabel: "ca. 21 Sekunden",
     timeLabel: "Vor etwa 4,4 Milliarden Jahren",
     speaker:
       "Aber zum Glück hat selbst ein Glutball irgendwann genug vom Dauerkochen. Die Erde kühlt ab, Wasserdampf sammelt sich in dicken, dicken Wolken – und dann öffnet der Himmel sämtliche Schleusen. Es regnet immer wieder, immer wieder über einen gewaltigen Zeitraum. Auf heißem Stein zischt das Wasser sofort los.",
@@ -182,8 +182,8 @@ export const scenes: Scene[] = [
   {
     id: 3,
     title: "Die ersten Ozeane entstehen",
-    duration: 38,
-    durationLabel: "ca. 38 Sekunden",
+    duration: 26.749375,
+    durationLabel: "ca. 27 Sekunden",
     timeLabel: "Vor etwa 4,4 Milliarden Jahren",
     speaker:
       "Jetzt wird es richtig nass. Der Regen findet jede Mulde. Aus Pfützen werden Seen, aus Seen Meere und schließlich riesige Ozeane. Noch kein Fisch, kein Seetang, nicht einmal eine freche Qualle. Trotzdem: Das ist ein Volltreffer. Stoffe können sich darin lösen, begegnen und später miteinander reagieren. Die Bühne ist bereitet. Jetzt fehlt nur noch eine Kleinigkeit: das Leben.",
@@ -243,8 +243,8 @@ export const scenes: Scene[] = [
   {
     id: 4,
     title: "Die Ursuppe - Wo alles begann",
-    duration: 34,
-    durationLabel: "ca. 34 Sekunden",
+    duration: 25.312625,
+    durationLabel: "ca. 25 Sekunden",
     timeLabel: "Vor etwa 4 Milliarden Jahren",
     speaker:
       "Willkommen in der berühmten Ursuppe. Klingt nach Mittagessen, schmeckt aber vermutlich nicht ganz so gut. Im warmen Wasser treiben Mineralstoffe und einfache Moleküle. Blitze, Vulkanwärme und Sonnenlicht liefern Energie für immer neue Verbindungen. Eine fertige Zelle springt dabei nicht plötzlich aus dem Topf. Wie Chemie tatsächlich zu Leben wurde, bleibt eines der spannendsten Rätsel der Forschung.",
@@ -304,8 +304,8 @@ export const scenes: Scene[] = [
   {
     id: 5,
     title: "Die erste Zelle",
-    duration: 52,
-    durationLabel: "ca. 52 Sekunden",
+    duration: 31.242417,
+    durationLabel: "ca. 31 Sekunden",
     timeLabel: "Vor mindestens 3,5 Milliarden Jahren",
     speaker:
       "Und jetzt musst du sehr, sehr klein denken. Zwischen Mineralien bilden sich winzige Bläschen mit membranähnlichen Hüllen – sozusagen Einzimmerwohnungen für chemische Reaktionen. Darin können Stoffe zusammenbleiben, obwohl draußen das übliche Urmeerchaos tobt. Wie daraus die erste echte Zelle entstand, wissen wir leider nicht so ganz genau. Aber wir wissen: Irgendwann konnte sich etwas erhalten und vermehren. Glückwunsch, liebe Erde! Du hast Leben!",
@@ -365,8 +365,8 @@ export const scenes: Scene[] = [
   {
     id: 6,
     title: "Das Leben breitet sich aus",
-    duration: 32,
-    durationLabel: "ca. 32 Sekunden",
+    duration: 25.077542,
+    durationLabel: "ca. 25 Sekunden",
     timeLabel: "Vor etwa 3,5 Milliarden Jahren",
     speaker:
       "Die erste Zelle ist kaum da, schon entdeckt sie den ältesten Wachstumstrick der Welt: Teilen, vermehren. Aus einer werden zwei, aus zwei vier und so weiter und so weiter – und niemand muss dafür einen Bauantrag stellen. Manche Zellen kleben an Felsen, andere treiben durchs Wasser. Noch ist alles mikroskopisch klein, aber das Leben hat offenbar nicht vor, eine seltene Erscheinung zu bleiben.",
@@ -417,8 +417,8 @@ export const scenes: Scene[] = [
   {
     id: 7,
     title: "Die Erfinder des Sauerstoffs",
-    duration: 37,
-    durationLabel: "ca. 37 Sekunden",
+    duration: 28.551833,
+    durationLabel: "ca. 29 Sekunden",
     timeLabel: "Vor mindestens 2,4 Milliarden Jahren",
     speaker:
       "Die unscheinbaren Teppiche, die du hier siehst, sind echte Erfinder: Cyanobakterien. Sie nutzen Licht, Wasser und Kohlendioxid, bauen daraus energiereiche Stoffe und geben Sauerstoff ab. Anfangs Bläschen für Bläschen. Für dich und für uns ist Sauerstoff eine Selbstverständlichkeit. Damals ist er eine völlig neue Zutat im planetarischen Kochstudio. Und wie bei neuen Zutaten üblich, verträgt sie längst nicht jeder.",
@@ -475,8 +475,8 @@ export const scenes: Scene[] = [
   {
     id: 8,
     title: "Die Sauerstoff-Revolution",
-    duration: 34,
-    durationLabel: "ca. 34 Sekunden",
+    duration: 25.33875,
+    durationLabel: "ca. 25 Sekunden",
     timeLabel: "Vor etwa 2,4 Milliarden Jahren",
     speaker:
       "Der neu gebackene Sauerstoff hat jetzt erst einmal alle Hände voll zu tun. Im Meer reagiert er mit gelöstem Eisen und anderen Stoffen. Erst viel, viel später sammelt er sich in der Luft. Für viele damalige Mikroben ist er das pure Gift. Viele sterben. Andere lernen, mit ihm besonders viel Energie zu gewinnen. Die Erde wechselt ihre Atmosphäre – ohne Rücksicht auf die bisherigen Mieter.",
@@ -522,8 +522,8 @@ export const scenes: Scene[] = [
   {
     id: 9,
     title: "Die Revolution in der Zelle",
-    duration: 47,
-    durationLabel: "ca. 47 Sekunden",
+    duration: 30.641625,
+    durationLabel: "ca. 31 Sekunden",
     timeLabel: "Vor etwa 1,8 Milliarden Jahren",
     speaker:
       "Und jetzt passiert etwas völlig Verrücktes. Eine größere Zelle nimmt ein Bakterium auf und verdaut es ausnahmsweise nicht. Das Bakterium liefert reichlich Energie, die große Zelle bietet Schutz und Verpflegung. Also bleiben sie zusammen. Aus den Nachfahren der kleinen Mitbewohner werden später die Mitochondrien – die Kraftwerke auch deiner Zellen. Die haben wir immer noch in uns. Denn diese Zweck-WG läuft tatsächlich bis heute. Und zwar: Sie läuft super.",
@@ -578,8 +578,8 @@ export const scenes: Scene[] = [
   {
     id: 10,
     title: "Die ersten komplexen Lebewesen",
-    duration: 41,
-    durationLabel: "ca. 41 Sekunden",
+    duration: 30.4065,
+    durationLabel: "ca. 30 Sekunden",
     timeLabel: "Vor etwa 1,5 Milliarden Jahren",
     speaker:
       "Mit dieser neuen Energie werden Zellen zu kleinen Wunderpaketen. Manche jagen, andere betreiben Fotosynthese, wieder andere bauen ganze Kolonien. Einen Chef oder Bauplan gibt es nicht. Zufällige erbliche Veränderungen liefern Varianten. Ganz wichtig: Die natürliche Auslese sortiert das Ganze. Das dauert viele, viele Generationen. Aber Evolution hat eben keinen Feierabend. So füllt sich das Meer mit immer neuen Formen und Fähigkeiten.",
@@ -639,8 +639,8 @@ export const scenes: Scene[] = [
   {
     id: 11,
     title: "Zusammen geht mehr - Die ersten Vielzeller",
-    duration: 38,
-    durationLabel: "ca. 38 Sekunden",
+    duration: 25.155917,
+    durationLabel: "ca. 25 Sekunden",
     timeLabel: "Vor mehr als 1 Milliarde Jahren",
     speaker:
       "Und bei der nächsten Teilung sagen manche Zellen anscheinend: „Ach, bleibt doch noch.“ Sie hängen tatsächlich zusammen, tauschen Signale aus und verteilen Aufgaben. Eine Zelle kümmert sich ums Bewegen, eine andere um Nahrung oder Schutz. Plötzlich muss nicht mehr jede Zelle alles alleine schaffen. So entstehen Vielzeller. Teamarbeit, lange bevor irgendjemand das erste Sitzungsprotokoll erfand.",
@@ -689,8 +689,8 @@ export const scenes: Scene[] = [
   {
     id: 12,
     title: "Die ersten Tiere",
-    duration: 35,
-    durationLabel: "ca. 35 Sekunden",
+    duration: 28.447333,
+    durationLabel: "ca. 28 Sekunden",
     timeLabel: "Vor rund 570 Millionen Jahren",
     speaker:
       "Schau dir das Bild an. Wenn du jetzt ins Meer tauchst, wirkt es wie eine Ausstellung sehr weicher Sofakissen. Manche Wesen sehen aus wie Blätter, andere wie Matten oder gerippte Scheiben. Augen, Beine und Zähne? Noch nicht im Sortiment. Einige sind wahrscheinlich Tiere, andere geben Forschenden bis heute Rätsel auf. Willkommen in der Ediacara-Welt – fremdartig, weich und bis heute ziemlich rätselhaft.",
@@ -734,8 +734,8 @@ export const scenes: Scene[] = [
   {
     id: 13,
     title: "Die Kambrische Explosion",
-    duration: 41,
-    durationLabel: "ca. 41 Sekunden",
+    duration: 29.3355,
+    durationLabel: "ca. 29 Sekunden",
     timeLabel: "Vor rund 540 Millionen Jahren",
     speaker:
       "Und jetzt wird das Meer zur großen Erfinderwerkstatt. In geologisch relativ kurzer Zeit erscheinen viele neue Körperformen. Es gibt plötzlich so etwas wie Augen, Panzer, Greifarme und harte Schalen. Wer fressen will, muss Beute finden. Wer nicht gefressen werden will, braucht wirksamen Schutz. Dieses evolutionäre Wettrüsten heißt Kambrische Explosion. Keine Sorge, es knallt nichts – aber es ging einfach alles verdammt schnell.",
@@ -785,8 +785,8 @@ export const scenes: Scene[] = [
   {
     id: 14,
     title: "Der Sprung an Land",
-    duration: 35,
-    durationLabel: "ca. 35 Sekunden",
+    duration: 25.4955,
+    durationLabel: "ca. 25 Sekunden",
     timeLabel: "Vor etwa 470 Millionen Jahren",
     speaker:
       "Und irgendwann schaut sich eine kleine Pflanze das Festland an und denkt sich: „Puh, sieht eigentlich ganz gemütlich aus.“ Ganz schön mutig, denn hier oben gibt es weder Bademeister noch Nachschub aus dem Meer. Aber der Plan geht auf: Immer mehr Pflanzen ziehen an Land und machen aus grauen Felsen langsam eine grüne Welt. Ganz nebenbei bereiten sie das größte Buffet der Erdgeschichte vor.",
@@ -852,8 +852,8 @@ export const scenes: Scene[] = [
   {
     id: 15,
     title: "Die ersten Tiere an Land",
-    duration: 34,
-    durationLabel: "ca. 34 Sekunden",
+    duration: 22.752625,
+    durationLabel: "ca. 23 Sekunden",
     timeLabel: "Vor etwa 430 Millionen Jahren",
     speaker:
       "Und wo es etwas zu futtern gibt, da dauert es bekanntlich nicht lange. Kaum haben die Pflanzen das Land begrünt, stehen auch schon die ersten Gäste vor der Tür. Zugegeben, besonders elegant sieht das jetzt noch nicht aus. Eher so wie: „Laufen? Muss ich das erst üben?“ Aber genau mit diesen wackeligen allerersten Schritten beginnt eine völlig neue Erfolgsgeschichte.",
@@ -922,8 +922,8 @@ export const scenes: Scene[] = [
   {
     id: 16,
     title: "Der große Schritt - Wirbeltiere erobern das Land",
-    duration: 37,
-    durationLabel: "ca. 37 Sekunden",
+    duration: 32.626917,
+    durationLabel: "ca. 33 Sekunden",
     timeLabel: "Devon, vor etwa 375 Millionen Jahren",
     speaker:
       "Okay, aber jetzt wird es richtig spannend. Dieser Fisch hat offenbar eine ziemlich verrückte Idee. Er möchte das Wasser verlassen. Stell dir vor, deine Vorfahren hätten ihr ganzes Leben im Meer verbracht und plötzlich kommt einer auf die Idee: „Da drüben auf dem Land schaue ich mich mal um.“ Verrückt? Vielleicht. Aber genau solche mutigen Experimente haben die Evolution vorangebracht. Aus solchen Pionieren entwickeln sich später Amphibien, Reptilien, Dinosaurier, Säugetiere und irgendwann sogar wir Menschen.",
@@ -996,8 +996,8 @@ export const scenes: Scene[] = [
   {
     id: 17,
     title: "Das Ei, das die Welt veränderte",
-    duration: 30,
-    durationLabel: "ca. 30 Sekunden",
+    duration: 23.066083,
+    durationLabel: "ca. 23 Sekunden",
     timeLabel: "Vor etwa 320 Millionen Jahren",
     speaker:
       "Und der erste Ausflug an Land hat offenbar richtig Spaß gemacht. Jetzt wollen manche Tiere gleich ganz umziehen. Die Amphibien sind schon ziemlich mutig. Für das Kinderzimmer brauchen sie aber immer noch Wasser. Die Reptilien lösen das Problem ziemlich clever. Sie bringen ihr eigenes Kinderzimmer einfach mit: das Ei! Nicht schlecht, Natur. Wirklich nicht schlecht!",
@@ -1068,8 +1068,8 @@ export const scenes: Scene[] = [
   {
     id: 18,
     title: "Die Herrscher der Erde",
-    duration: 43,
-    durationLabel: "ca. 43 Sekunden",
+    duration: 32.0,
+    durationLabel: "ca. 32 Sekunden",
     timeLabel: "Vor etwa 230 Millionen Jahren",
     speaker:
       "Tada! Jetzt betreten die absoluten Superstars der Urzeit die Bühne. Willkommen im Zeitalter der Giganten. Hier läuft nun alles herum: von winzigen Jägern bis zu Pflanzenfressern, die locker aus dem dritten Stock die Dachrinne putzen könnten. Alles Mögliche ist vertreten. Und weißt du was? Die Dinosaurier bleiben nicht ein paar Jahre, nicht ein paar Millionen Jahre, sondern fast 170 Millionen Jahre. Dagegen ist die Menschheit gerade erst mal eingezogen.",
@@ -1159,8 +1159,8 @@ export const scenes: Scene[] = [
   {
     id: 19,
     title: "Der Tag, an dem sich alles änderte",
-    duration: 44,
-    durationLabel: "ca. 44 Sekunden",
+    duration: 36.8065,
+    durationLabel: "ca. 37 Sekunden",
     timeLabel: "Vor etwa 66 Millionen Jahren",
     speaker:
       "Es ist ein ganz gewöhnlicher Morgen. Keines dieser Tiere ahnt, dass sich heute alles – aber auch wirklich alles – verändern wird. Hoch oben am Himmel erscheint ein winziger Lichtpunkt. Zunächst wirkt er harmlos, doch dieser Brocken ist mehrere Kilometer groß. Er rast schneller und schneller auf die Erde zu – schneller als eine Gewehrkugel fliegt. Wenige Minuten später schlägt er im Gebiet des heutigen Mexiko ein. In diesem Moment endet das Zeitalter der Dinosaurier. Gleichzeitig beginnt ein völlig neues Kapitel der Erdgeschichte.",
@@ -1236,8 +1236,8 @@ export const scenes: Scene[] = [
   {
     id: 20,
     title: "Eine neue Chance",
-    duration: 42,
-    durationLabel: "ca. 42 Sekunden",
+    duration: 25.208125,
+    durationLabel: "ca. 25 Sekunden",
     timeLabel: "Vor etwa 65 Millionen Jahren",
     speaker:
       "Nach der Katastrophe wirkt die Erde gähnend leer. Aber nicht ganz leer. Denn wenn du genau hinguckst, dann siehst du irgendwo ein kleines Tierchen. Es ist ein Säugetier. Denn jetzt kommt die Stunde der Säugetiere. Ganz klein, ganz unscheinbar. Während die Dinos Millionen Jahre die Erde beherrschten, führten sie eher ein Schattendasein. Aber jetzt beginnt ihre große Zeit.",
@@ -1278,8 +1278,8 @@ export const scenes: Scene[] = [
   {
     id: 21,
     title: "Ein kleiner Schritt für ein Säugetier ...",
-    duration: 33,
-    durationLabel: "ca. 33 Sekunden",
+    duration: 26.174667,
+    durationLabel: "ca. 26 Sekunden",
     timeLabel: "Vor etwa 60 Millionen Jahren",
     speaker:
       "Diese Säugetiere sind zunächst winzig und unscheinbar, aber sie stehen vor einer riesengroßen Zukunft. Manche Säuger leben später in Bäumen, andere im Wasser oder in offenen Landschaften. Sie sind extrem anpassungsfähig. Und unter ihren fernen Nachkommen entsteht schließlich eine Art, die Werkzeuge baut, Feuer nutzt und Fragen über ihre eigene Geschichte stellt. Kommt dir das irgendwie bekannt vor?",
@@ -1346,8 +1346,8 @@ export const scenes: Scene[] = [
   {
     id: 22,
     title: "Ein Wimpernschlag",
-    duration: 54,
-    durationLabel: "ca. 54 Sekunden",
+    duration: 42.579583,
+    durationLabel: "ca. 43 Sekunden",
     timeLabel: "Heute",
     speaker:
       "Viereinhalb Milliarden Jahre. Kaum vorstellbar, oder? Aus glühendem Gestein wurden Ozeane. Aus winzigen Zellen entstand die unglaubliche Vielfalt des Lebens. Dinosaurier kamen und gingen, Säugetiere übernahmen die Bühne. Und irgendwann erschien ein Wesen, das begann, Fragen zu stellen: Warum gibt es Berge? Warum singen Vögel? Warum blühen Blumen? Warum bin ich überhaupt hier? Vielleicht ist genau das die erstaunlichste Entwicklung der ganzen Erdgeschichte: dass die Natur ein Lebewesen hervorgebracht hat, das neugierig genug ist, ihre Geschichte zu entdecken. Und genau diese Reise beginnt für uns jetzt erst richtig.",

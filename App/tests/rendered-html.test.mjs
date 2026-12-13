@@ -146,7 +146,7 @@ test("enthält Episode 2 vollständig und getrennt von Episode 1", async () => {
   );
   assert.ok(episodeTwo.every((scene) => scene.hotspots.length === 2));
   assert.ok(episodeTwo.every((scene) => scene.quiz.options.length >= 3));
-  assert.ok(episodeTwo.every((scene) => scene.audioPath.endsWith(".m4a")));
+  assert.ok(episodeTwo.every((scene) => scene.audioPath.endsWith(".mp3")));
   await Promise.all(
     episodeTwo.map((scene) =>
       access(
@@ -434,8 +434,8 @@ test("legt Episode 3 mit Sprecheraufnahmen im Format von Episode 2 an", async ()
   assert.match(ambientSound, /228: \["birds", "rustle"\]/);
   assert.match(ambientSound, /progress >= 0\.94/);
   assert.match(ambientSound, /from: 92/);
-  assert.equal((episodeThreeData.match(/sprecher-(?:und-veo-)?szene-\d{2}-v1\.m4a/g) ?? []).length, 28);
-  assert.equal((episodeThreeData.match(/sprecher-und-veo-szene-\d{2}-v1\.m4a/g) ?? []).length, 11);
+  assert.equal((episodeThreeData.match(/fish-micha-v1\/E03_S\d{2}(?:-film\.m4a|\.mp3)/g) ?? []).length, 28);
+  assert.equal((episodeThreeData.match(/fish-micha-v1\/E03_S\d{2}-film\.m4a/g) ?? []).length, 11);
   assert.doesNotMatch(episodeThreeData, /vorschau-szene-\d{2}-v1\.wav/);
   assert.match(episodeThreeApp, /Noch nicht richtig/);
   assert.doesNotMatch(
@@ -907,7 +907,7 @@ test("verknüpft Michas Aufnahmen für alle 22 Szenen", async () => {
   assert.match(narration, /model: "gpt-4o-mini-tts"/);
   assert.match(narration, /voice: "cedar"/);
   assert.equal(
-    (narration.match(/sprecher-micha-v1\.m4a/g) ?? []).length,
+    (narration.match(/fish-micha-v1\/E01_S\d{2}\.mp3/g) ?? []).length,
     22,
   );
   assert.match(narration, /displayName: "Micha"/);
@@ -1035,7 +1035,7 @@ test("aktualisiert Episode 2 und 3 automatisch und ohne Unterbrechung der Sprech
   assert.match(episodeThreeApp, /window\.location\.replace\(updateUrl\.href\)/);
   assert.match(episodeThreeApp, /Boolean\(knownSignature\)/);
   assert.match(episodeThreeApp, /let hasActiveController = Boolean/);
-  assert.match(worker, /const CACHE_NAME = "zeitreise-v156"/);
+  assert.match(worker, /const CACHE_NAME = "zeitreise-v157"/);
   assert.doesNotMatch(worker, /client\.navigate\(url\.href\)/);
   assert.match(worker, /hintergrund-sternsystem-v1\.png/);
   assert.match(worker, /hintergrund-feuerplanet-v1\.png/);
@@ -1067,8 +1067,8 @@ test("spielt Veo-Clips in Episode 2 als Schleife oder einmal bis zum Standbild",
   assert.match(visuals, /bewegung-feuer-veo-v1\.mp4/);
   assert.match(visuals, /bewegung-neandertaler-veo-v1\.mp4/);
   assert.match(visuals, /playback: "hold"/);
-  assert.match(visuals, /sprecher-und-veo-szene-01-v3\.m4a/);
-  assert.match(visuals, /sprecher-und-veo-szene-11-v3\.m4a/);
+  assert.match(visuals, /fish-micha-v1\/E02_S01-film\.m4a/);
+  assert.match(visuals, /fish-micha-v1\/E02_S11-film\.m4a/);
   assert.match(app, /episodeTwoSceneSoundtrack\(scene\.id\) \?\? scene\.audioPath/);
   assert.match(visual, /poster=\{visual\.video\.poster\}/);
   assert.match(visual, /video\.pause\(\)/);
@@ -1088,8 +1088,8 @@ test("spielt Veo-Clips in Episode 2 als Schleife oder einmal bis zum Standbild",
       ),
     ),
   );
-  assert.match(worker, /sprecher-und-veo-szene-01-v3\.m4a/);
-  assert.match(worker, /sprecher-und-veo-szene-11-v3\.m4a/);
+  assert.match(worker, /fish-micha-v1\/E02_S01-film\.m4a/);
+  assert.match(worker, /fish-micha-v1\/E02_S11-film\.m4a/);
   assert.doesNotMatch(worker, /bewegung-primaten-veo-v1\.mp4/);
   assert.doesNotMatch(worker, /bewegung-feuer-veo-v1\.mp4/);
   assert.doesNotMatch(worker, /bewegung-neandertaler-veo-v1\.mp4/);
@@ -1296,7 +1296,7 @@ test("enthält Abschlussquiz sowie Über-mich- und Impressumsseite", async () =>
   assert.doesNotMatch(imprint, /info-simple-footer/);
   assert.match(historyBack, /href="\/\?weiter=1"/);
   assert.doesNotMatch(historyBack, /window\.history\.back/);
-  assert.match(worker, /const CACHE_NAME = "zeitreise-v156"/);
+  assert.match(worker, /const CACHE_NAME = "zeitreise-v157"/);
   assert.match(worker, /CACHE_SCENES/);
   assert.match(worker, /SCENE_ASSETS/);
   assert.match(app, /registration\.active\?\.postMessage/);
@@ -1859,4 +1859,41 @@ test("belebt Ursuppe und frühe Landküste in Szene 4 und 14", async () => {
   assert.match(styles, /lagoon-bubble-rise/);
   assert.match(styles, /landfall-plant-breathe/);
   assert.match(styles, /landfall-surf-wash/);
+});
+
+test("verknüpft alle 64 Fish-Aufnahmen mit Laufzeiten, Texten und Offline-Cache", async () => {
+  const { default: ts } = await import("typescript");
+  const { runInNewContext } = await import("node:vm");
+  const { createHash } = await import("node:crypto");
+  async function load(name) {
+    const source = await readFile(new URL("../app/data/" + name, import.meta.url), "utf8");
+    const context = { exports: {} };
+    runInNewContext(ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.CommonJS } }).outputText, context);
+    return context.exports;
+  }
+  const records = JSON.parse(await readFile(new URL("../app/data/fishAudio.generated.json", import.meta.url), "utf8"));
+  const one = (await load("scenes.ts")).scenes;
+  const two = JSON.parse(await readFile(new URL("../app/data/episode2.compact.generated.json", import.meta.url), "utf8"));
+  const three = await load("episode3.ts");
+  const narration = (await load("narration.ts")).narrationTracks;
+  const oneVideos = (await load("episode1Videos.ts")).episodeOneSceneVideos;
+  const twoVisuals = (await load("episode2CompactVisuals.ts")).episodeTwoCompactVisuals;
+  const captions = (await load("captions.ts")).captionTracks;
+  const worker = await readFile(new URL("../public/sw.js", import.meta.url), "utf8");
+  assert.equal(records.length, 64);
+  assert.equal(new Set(records.map(r => r.id)).size, 64);
+  for (const r of records) {
+    const scene = [one,two,three.episodeThreeScenes][r.episode-1].find(s=>s.id===r.scene);
+    const text = r.episode===3 ? scene.speakerText.join("\n\n") : scene.speaker;
+    assert.equal(createHash("sha256").update(text).digest("hex"),r.textSha256,r.id);
+    const actual = r.episode===1 ? (oneVideos.find(v=>v.sceneId===r.scene)?.soundtrack ?? narration[r.scene])
+      : r.episode===2 ? (twoVisuals.find(v=>v.id===r.scene)?.video?.soundtrack ?? scene.audioPath)
+      : three.episodeThreeSceneAudio[r.scene];
+    assert.equal(actual,r.path,r.id);
+    assert.ok(worker.includes(r.path),r.id+" offline");
+    assert.ok(r.duration>5 && r.duration<180);
+    assert.equal(r.episode===3 ? three.episodeThreeSceneDurations[r.scene] : scene.duration,r.duration);
+    await access(new URL("../public"+r.path,import.meta.url));
+    if(r.episode===1) assert.equal(captions[r.scene].map(c=>c.text).join(" "),text);
+  }
 });

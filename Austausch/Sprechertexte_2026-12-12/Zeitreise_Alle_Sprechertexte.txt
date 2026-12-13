@@ -1,0 +1,610 @@
+ZEITREISE – ALLE SPRECHERTEXTE
+Aktuell eingebaute App-Fassung · Export vom 12. Dezember 2026
+
+Episode 1: 22 Szenen · 1.378 Wörter
+Episode 2: 14 Szenen · 1.346 Wörter
+Episode 3: 28 Szenen · 2.826 Wörter
+Gesamt: 64 Szenen · 5.550 Wörter
+
+Die Szenentexte sind wortgleich aus den lokalen App-Daten übernommen.
+Überschriften und Zeitangaben dienen der Orientierung und gehören nicht zum gesprochenen Text.
+Für die Audio-Erzeugung stehen im ZIP-Paket reine Szenentexte und eine strukturierte JSON-Datei bereit.
+
+EPISODE 1 – Die Geschichte des Lebens
+
+E01_S01 · Szene 01 – Die junge Erde
+Vor mehr als 4 Milliarden Jahren
+
+Tadaa! Du landest auf der jungen Erde. Was ist das? Der Boden glüht, Vulkane husten Asche, und aus allen Ritzen dampft es. Meer? Wald? Kiosk? Fehlanzeige. Hier gibt es nur Feuer, Gestein und eine ziemlich ungemütliche Atmosphäre. Kaum zu glauben: Aus diesem chaotischen Glutball wird einmal dein Zuhause.
+
+
+E01_S02 · Szene 02 – Die Erde kühlt langsam ab
+Vor etwa 4,4 Milliarden Jahren
+
+Aber zum Glück hat selbst ein Glutball irgendwann genug vom Dauerkochen. Die Erde kühlt ab, Wasserdampf sammelt sich in dicken, dicken Wolken – und dann öffnet der Himmel sämtliche Schleusen. Es regnet immer wieder, immer wieder über einen gewaltigen Zeitraum. Auf heißem Stein zischt das Wasser sofort los.
+
+
+E01_S03 · Szene 03 – Die ersten Ozeane entstehen
+Vor etwa 4,4 Milliarden Jahren
+
+Jetzt wird es richtig nass. Der Regen findet jede Mulde. Aus Pfützen werden Seen, aus Seen Meere und schließlich riesige Ozeane. Noch kein Fisch, kein Seetang, nicht einmal eine freche Qualle. Trotzdem: Das ist ein Volltreffer. Stoffe können sich darin lösen, begegnen und später miteinander reagieren. Die Bühne ist bereitet. Jetzt fehlt nur noch eine Kleinigkeit: das Leben.
+
+
+E01_S04 · Szene 04 – Die Ursuppe - Wo alles begann
+Vor etwa 4 Milliarden Jahren
+
+Willkommen in der berühmten Ursuppe. Klingt nach Mittagessen, schmeckt aber vermutlich nicht ganz so gut. Im warmen Wasser treiben Mineralstoffe und einfache Moleküle. Blitze, Vulkanwärme und Sonnenlicht liefern Energie für immer neue Verbindungen. Eine fertige Zelle springt dabei nicht plötzlich aus dem Topf. Wie Chemie tatsächlich zu Leben wurde, bleibt eines der spannendsten Rätsel der Forschung.
+
+
+E01_S05 · Szene 05 – Die erste Zelle
+Vor mindestens 3,5 Milliarden Jahren
+
+Und jetzt musst du sehr, sehr klein denken. Zwischen Mineralien bilden sich winzige Bläschen mit membranähnlichen Hüllen – sozusagen Einzimmerwohnungen für chemische Reaktionen. Darin können Stoffe zusammenbleiben, obwohl draußen das übliche Urmeerchaos tobt. Wie daraus die erste echte Zelle entstand, wissen wir leider nicht so ganz genau. Aber wir wissen: Irgendwann konnte sich etwas erhalten und vermehren. Glückwunsch, liebe Erde! Du hast Leben!
+
+
+E01_S06 · Szene 06 – Das Leben breitet sich aus
+Vor etwa 3,5 Milliarden Jahren
+
+Die erste Zelle ist kaum da, schon entdeckt sie den ältesten Wachstumstrick der Welt: Teilen, vermehren. Aus einer werden zwei, aus zwei vier und so weiter und so weiter – und niemand muss dafür einen Bauantrag stellen. Manche Zellen kleben an Felsen, andere treiben durchs Wasser. Noch ist alles mikroskopisch klein, aber das Leben hat offenbar nicht vor, eine seltene Erscheinung zu bleiben.
+
+
+E01_S07 · Szene 07 – Die Erfinder des Sauerstoffs
+Vor mindestens 2,4 Milliarden Jahren
+
+Die unscheinbaren Teppiche, die du hier siehst, sind echte Erfinder: Cyanobakterien. Sie nutzen Licht, Wasser und Kohlendioxid, bauen daraus energiereiche Stoffe und geben Sauerstoff ab. Anfangs Bläschen für Bläschen. Für dich und für uns ist Sauerstoff eine Selbstverständlichkeit. Damals ist er eine völlig neue Zutat im planetarischen Kochstudio. Und wie bei neuen Zutaten üblich, verträgt sie längst nicht jeder.
+
+
+E01_S08 · Szene 08 – Die Sauerstoff-Revolution
+Vor etwa 2,4 Milliarden Jahren
+
+Der neu gebackene Sauerstoff hat jetzt erst einmal alle Hände voll zu tun. Im Meer reagiert er mit gelöstem Eisen und anderen Stoffen. Erst viel, viel später sammelt er sich in der Luft. Für viele damalige Mikroben ist er das pure Gift. Viele sterben. Andere lernen, mit ihm besonders viel Energie zu gewinnen. Die Erde wechselt ihre Atmosphäre – ohne Rücksicht auf die bisherigen Mieter.
+
+
+E01_S09 · Szene 09 – Die Revolution in der Zelle
+Vor etwa 1,8 Milliarden Jahren
+
+Und jetzt passiert etwas völlig Verrücktes. Eine größere Zelle nimmt ein Bakterium auf und verdaut es ausnahmsweise nicht. Das Bakterium liefert reichlich Energie, die große Zelle bietet Schutz und Verpflegung. Also bleiben sie zusammen. Aus den Nachfahren der kleinen Mitbewohner werden später die Mitochondrien – die Kraftwerke auch deiner Zellen. Die haben wir immer noch in uns. Denn diese Zweck-WG läuft tatsächlich bis heute. Und zwar: Sie läuft super.
+
+
+E01_S10 · Szene 10 – Die ersten komplexen Lebewesen
+Vor etwa 1,5 Milliarden Jahren
+
+Mit dieser neuen Energie werden Zellen zu kleinen Wunderpaketen. Manche jagen, andere betreiben Fotosynthese, wieder andere bauen ganze Kolonien. Einen Chef oder Bauplan gibt es nicht. Zufällige erbliche Veränderungen liefern Varianten. Ganz wichtig: Die natürliche Auslese sortiert das Ganze. Das dauert viele, viele Generationen. Aber Evolution hat eben keinen Feierabend. So füllt sich das Meer mit immer neuen Formen und Fähigkeiten.
+
+
+E01_S11 · Szene 11 – Zusammen geht mehr - Die ersten Vielzeller
+Vor mehr als 1 Milliarde Jahren
+
+Und bei der nächsten Teilung sagen manche Zellen anscheinend: „Ach, bleibt doch noch.“ Sie hängen tatsächlich zusammen, tauschen Signale aus und verteilen Aufgaben. Eine Zelle kümmert sich ums Bewegen, eine andere um Nahrung oder Schutz. Plötzlich muss nicht mehr jede Zelle alles alleine schaffen. So entstehen Vielzeller. Teamarbeit, lange bevor irgendjemand das erste Sitzungsprotokoll erfand.
+
+
+E01_S12 · Szene 12 – Die ersten Tiere
+Vor rund 570 Millionen Jahren
+
+Schau dir das Bild an. Wenn du jetzt ins Meer tauchst, wirkt es wie eine Ausstellung sehr weicher Sofakissen. Manche Wesen sehen aus wie Blätter, andere wie Matten oder gerippte Scheiben. Augen, Beine und Zähne? Noch nicht im Sortiment. Einige sind wahrscheinlich Tiere, andere geben Forschenden bis heute Rätsel auf. Willkommen in der Ediacara-Welt – fremdartig, weich und bis heute ziemlich rätselhaft.
+
+
+E01_S13 · Szene 13 – Die Kambrische Explosion
+Vor rund 540 Millionen Jahren
+
+Und jetzt wird das Meer zur großen Erfinderwerkstatt. In geologisch relativ kurzer Zeit erscheinen viele neue Körperformen. Es gibt plötzlich so etwas wie Augen, Panzer, Greifarme und harte Schalen. Wer fressen will, muss Beute finden. Wer nicht gefressen werden will, braucht wirksamen Schutz. Dieses evolutionäre Wettrüsten heißt Kambrische Explosion. Keine Sorge, es knallt nichts – aber es ging einfach alles verdammt schnell.
+
+
+E01_S14 · Szene 14 – Der Sprung an Land
+Vor etwa 470 Millionen Jahren
+
+Und irgendwann schaut sich eine kleine Pflanze das Festland an und denkt sich: „Puh, sieht eigentlich ganz gemütlich aus.“ Ganz schön mutig, denn hier oben gibt es weder Bademeister noch Nachschub aus dem Meer. Aber der Plan geht auf: Immer mehr Pflanzen ziehen an Land und machen aus grauen Felsen langsam eine grüne Welt. Ganz nebenbei bereiten sie das größte Buffet der Erdgeschichte vor.
+
+
+E01_S15 · Szene 15 – Die ersten Tiere an Land
+Vor etwa 430 Millionen Jahren
+
+Und wo es etwas zu futtern gibt, da dauert es bekanntlich nicht lange. Kaum haben die Pflanzen das Land begrünt, stehen auch schon die ersten Gäste vor der Tür. Zugegeben, besonders elegant sieht das jetzt noch nicht aus. Eher so wie: „Laufen? Muss ich das erst üben?“ Aber genau mit diesen wackeligen allerersten Schritten beginnt eine völlig neue Erfolgsgeschichte.
+
+
+E01_S16 · Szene 16 – Der große Schritt - Wirbeltiere erobern das Land
+Devon, vor etwa 375 Millionen Jahren
+
+Okay, aber jetzt wird es richtig spannend. Dieser Fisch hat offenbar eine ziemlich verrückte Idee. Er möchte das Wasser verlassen. Stell dir vor, deine Vorfahren hätten ihr ganzes Leben im Meer verbracht und plötzlich kommt einer auf die Idee: „Da drüben auf dem Land schaue ich mich mal um.“ Verrückt? Vielleicht. Aber genau solche mutigen Experimente haben die Evolution vorangebracht. Aus solchen Pionieren entwickeln sich später Amphibien, Reptilien, Dinosaurier, Säugetiere und irgendwann sogar wir Menschen.
+
+
+E01_S17 · Szene 17 – Das Ei, das die Welt veränderte
+Vor etwa 320 Millionen Jahren
+
+Und der erste Ausflug an Land hat offenbar richtig Spaß gemacht. Jetzt wollen manche Tiere gleich ganz umziehen. Die Amphibien sind schon ziemlich mutig. Für das Kinderzimmer brauchen sie aber immer noch Wasser. Die Reptilien lösen das Problem ziemlich clever. Sie bringen ihr eigenes Kinderzimmer einfach mit: das Ei! Nicht schlecht, Natur. Wirklich nicht schlecht!
+
+
+E01_S18 · Szene 18 – Die Herrscher der Erde
+Vor etwa 230 Millionen Jahren
+
+Tada! Jetzt betreten die absoluten Superstars der Urzeit die Bühne. Willkommen im Zeitalter der Giganten. Hier läuft nun alles herum: von winzigen Jägern bis zu Pflanzenfressern, die locker aus dem dritten Stock die Dachrinne putzen könnten. Alles Mögliche ist vertreten. Und weißt du was? Die Dinosaurier bleiben nicht ein paar Jahre, nicht ein paar Millionen Jahre, sondern fast 170 Millionen Jahre. Dagegen ist die Menschheit gerade erst mal eingezogen.
+
+
+E01_S19 · Szene 19 – Der Tag, an dem sich alles änderte
+Vor etwa 66 Millionen Jahren
+
+Es ist ein ganz gewöhnlicher Morgen. Keines dieser Tiere ahnt, dass sich heute alles – aber auch wirklich alles – verändern wird. Hoch oben am Himmel erscheint ein winziger Lichtpunkt. Zunächst wirkt er harmlos, doch dieser Brocken ist mehrere Kilometer groß. Er rast schneller und schneller auf die Erde zu – schneller als eine Gewehrkugel fliegt. Wenige Minuten später schlägt er im Gebiet des heutigen Mexiko ein. In diesem Moment endet das Zeitalter der Dinosaurier. Gleichzeitig beginnt ein völlig neues Kapitel der Erdgeschichte.
+
+
+E01_S20 · Szene 20 – Eine neue Chance
+Vor etwa 65 Millionen Jahren
+
+Nach der Katastrophe wirkt die Erde gähnend leer. Aber nicht ganz leer. Denn wenn du genau hinguckst, dann siehst du irgendwo ein kleines Tierchen. Es ist ein Säugetier. Denn jetzt kommt die Stunde der Säugetiere. Ganz klein, ganz unscheinbar. Während die Dinos Millionen Jahre die Erde beherrschten, führten sie eher ein Schattendasein. Aber jetzt beginnt ihre große Zeit.
+
+
+E01_S21 · Szene 21 – Ein kleiner Schritt für ein Säugetier ...
+Vor etwa 60 Millionen Jahren
+
+Diese Säugetiere sind zunächst winzig und unscheinbar, aber sie stehen vor einer riesengroßen Zukunft. Manche Säuger leben später in Bäumen, andere im Wasser oder in offenen Landschaften. Sie sind extrem anpassungsfähig. Und unter ihren fernen Nachkommen entsteht schließlich eine Art, die Werkzeuge baut, Feuer nutzt und Fragen über ihre eigene Geschichte stellt. Kommt dir das irgendwie bekannt vor?
+
+
+E01_S22 · Szene 22 – Ein Wimpernschlag
+Heute
+
+Viereinhalb Milliarden Jahre. Kaum vorstellbar, oder? Aus glühendem Gestein wurden Ozeane. Aus winzigen Zellen entstand die unglaubliche Vielfalt des Lebens. Dinosaurier kamen und gingen, Säugetiere übernahmen die Bühne. Und irgendwann erschien ein Wesen, das begann, Fragen zu stellen: Warum gibt es Berge? Warum singen Vögel? Warum blühen Blumen? Warum bin ich überhaupt hier? Vielleicht ist genau das die erstaunlichste Entwicklung der ganzen Erdgeschichte: dass die Natur ein Lebewesen hervorgebracht hat, das neugierig genug ist, ihre Geschichte zu entdecken. Und genau diese Reise beginnt für uns jetzt erst richtig.
+
+
+EPISODE 2 – Die Entwicklung des Menschen – Eine verzweigte Geschichte
+
+E02_S01 · Szene 01 – Der nächste Zeitsprung
+Vor etwa 60 bis 55 Millionen Jahren
+
+Unsere erste Reise endete bei einem kleinen Säugetier. Genau dort geht es weiter. Wälder breiten sich aus, und in den Baumkronen werden Greifhände, gutes räumliches Sehen und ein sicherer Gleichgewichtssinn äußerst praktisch. Wer hier daneben greift, bekommt schließlich keine zweite Probe. Doch halt: Dieses Tier ist nicht einfach ‚der erste Mensch‘. So bequem macht es uns die Evolution nicht. Vor uns liegt kein gerader Weg, sondern ein gewaltiger Stammbaum – mit vielen Ästen, überraschenden Abzweigungen und einigen Verwandten, von denen nur noch Zähne und Knochen übrig sind. Willkommen bei der Spurensuche nach uns selbst.
+
+
+E02_S02 · Szene 02 – Die Welt der Primaten
+Vor etwa 55 bis 10 Millionen Jahren
+
+In den Bäumen zählt jeder Griff. Viele frühe Primaten besitzen deshalb bewegliche Hände und Füße, empfindliche Fingerspitzen und nach vorn gerichtete Augen. Eine Art eingebautes Abstandsmessgerät – nur ohne Batterieanzeige. Millionen Jahre später ist aus dieser Verwandtschaft eine erstaunliche Vielfalt geworden. In Afrika, Asien und Europa leben zahlreiche Menschenaffen: manche klettern, manche bewegen sich häufiger am Boden, viele verschwinden wieder. Keiner trägt ein Schild mit der Aufschrift ‚Hier entlang zum Menschen‘. Unsere Linie ist nur ein Zweig unter vielen. Evolution verteilt keine Pokale. Sie probiert aus – und behält, was gerade funktioniert.
+
+
+E02_S03 · Szene 03 – Getrennte Wege
+Vor ungefähr 10 bis 6 Millionen Jahren
+
+Afrika wird jetzt zum Mosaik aus Wald, Buschland, Flussufern und offenen Flächen. Lebensräume verändern sich – und ihre Bewohner verändern sich mit. In dieser Zeit trennen sich auch die Wege unserer Vorfahren und der Vorfahren heutiger Schimpansen und Bonobos. Wichtig: Wir stammen nicht von den heutigen Schimpansen ab. Wir teilen mit ihnen einen älteren gemeinsamen Vorfahren. Wie der aussah, wissen wir nicht; Familienfotos waren damals noch erstaunlich selten. Von nun an entwickeln sich mehrere Linien gleichzeitig weiter. Keine führt von ‚primitiv‘ zu ‚fortschrittlich‘. Es sind einfach verschiedene Familiengeschichten – und unsere beginnt gerade erst interessant zu werden.
+
+
+E02_S04 · Szene 04 – Der rätselhafte Gang auf zwei Beinen
+Vor etwa 7 bis 4,4 Millionen Jahren
+
+Die nächste Spur steckt in ein paar sehr alten Knochen. Bei Sahelanthropus sprechen neue Untersuchungen dafür, dass er sich vor rund sieben Millionen Jahren zumindest zeitweise auf zwei Beinen bewegte. Einige Millionen Jahre später zeigt Ardi eine verblüffende Mischung: Ihr Becken passt zum aufrechten Gehen, ihr großer Zeh kann noch kräftig zugreifen. Praktisch, wenn der Boden interessant ist, der nächste Baum aber sicherer wirkt. Die Aktenlage bleibt dünn, doch eine Botschaft ist klar: Zweibeinigkeit wurde nicht an einem Dienstag fertig erfunden. Sie entstand Schritt für Schritt – während das Klettern noch lange zum Programm gehörte.
+
+
+E02_S05 · Szene 05 – Lucy und die Spuren in der Asche
+Vor etwa 3,6 bis 3,2 Millionen Jahren
+
+Jetzt melden sich zwei Zeugen. Der erste hinterlässt vor 3,6 Millionen Jahren Fußspuren in feuchter Vulkanasche von Laetoli. Ferse, Fußgewölbe, großer Zeh: Hier geht jemand aufrecht. Wer genau, bleibt offen – wahrscheinlich Australopithecus afarensis. Der zweite Zeuge heißt Lucy. Ihr Skelett zeigt ebenfalls regelmäßiges Gehen auf zwei Beinen. Lange Arme und gebogene Finger verraten aber: Klettern war weiterhin nützlich. Und ihr Gehirn ist deutlich kleiner als unseres. Erst kamen also die aufrechten Schritte, viel später das große Gehirn. Die Evolution hält sich offenbar nicht an die Reihenfolge, die wir für logisch halten.
+
+
+E02_S06 · Szene 06 – Der Stein, der alles durcheinanderbringt
+Früheste bekannte Funde vor etwa 3,3 Millionen Jahren
+
+Ein Schlag – und plötzlich stimmt die vertraute Geschichte nicht mehr. In Lomekwi liegen bearbeitete Steine, rund 3,3 Millionen Jahre alt. Das Problem: Sie sind älter als die frühesten sicher bekannten Fossilien der Gattung Homo. Wer hat sie hergestellt? Vielleicht eine Australopithecus-Art, vielleicht eine andere Homininenform. Der Erfinder hat seinen Namen leider nicht in den Stein geritzt. Sicher ist nur: Jemand wählte Material aus, hielt es fest und veränderte es mit wiederholten Schlägen. Das wirkt grob, verlangt aber Planung und Übung. Werkzeugtechnik begann offenbar, bevor unsere eigene Gattung überhaupt eindeutig auf der Bühne stand.
+
+
+E02_S07 · Szene 07 – Homo kommt in Bewegung
+Seit etwa 2,8 Millionen Jahren
+
+Mit der Gattung Homo beginnt kein sauber beschriftetes neues Kapitel. Der älteste Kiefer, den Forschende zu Homo stellen, ist etwa 2,8 Millionen Jahre alt. Doch Zähne, Hände, Gehirn und Körper verändern sich nicht im Gleichschritt – die Evolution führt offenbar keine ordentliche Checkliste. Später erscheint Homo erectus: längere Beine, kürzere Arme, ein Körper für weite Strecken. Sein Gehirn ist größer als bei früheren Homininen, aber entscheidend ist das Zusammenspiel aus Körper, Werkzeugen, Nahrung, Lernen und Gruppe. Kein einzelnes Merkmal macht plötzlich den Menschen. Doch zusammen bringen diese Veränderungen unsere Verwandten weit voran – im wahrsten Sinne des Wortes.
+
+
+E02_S08 · Szene 08 – Die erste große Reise
+Vor etwa 1,85 bis 1,7 Millionen Jahren
+
+Vor ungefähr 1,8 Millionen Jahren tauchen frühe Menschen außerhalb Afrikas auf. In Dmanisi, im heutigen Georgien, leben kleine Gruppen zwischen Grasland, Wald und Bergen. Später reichen Spuren bis weit nach Ostasien. Das war wahrscheinlich keine große Expedition mit Reiseleiter und festem Ziel. Generation für Generation folgten Menschen Wasser, Nahrung und günstigen Lebensräumen. Manche Wege endeten, andere führten weiter. Auf unserer Karte sieht das nach einer gewaltigen Wanderung aus. Für jeden Einzelnen war es vermutlich nur der nächste erreichbare Ort – und die uralte Frage: Gibt es dort vorne vielleicht etwas zu essen?
+
+
+E02_S09 · Szene 09 – Feuer verändert den Alltag
+Sicher kontrollierte Feuerstellen spätestens vor etwa 790.000 Jahren
+
+Feuer ist Wärme, Licht und Schutz. Es macht manche Nahrung leichter verdaulich und schafft einen Ort, an dem eine Gruppe zusammenkommt. Vermutlich ist es auch der erste Treffpunkt, an dem alle behaupten, jemand anderes solle Holz nachlegen. Sicher kontrollierte Feuerstellen kennen wir spätestens vor etwa 790.000 Jahren. Es gibt ältere Brandspuren, doch ein schwarzer Fleck ist noch keine Küche – dort könnte auch ein Busch gebrannt haben. Entscheidend ist die wiederholte, kontrollierte Nutzung. Erst dann wird aus einer Flamme ein Werkzeug, das Nahrung, Sicherheit und wahrscheinlich auch das gemeinsame Lernen verändert.
+
+
+E02_S10 · Szene 10 – Eine Welt voller Menschenformen
+Vor etwa 700.000 bis 300.000 Jahren
+
+Je näher wir unserer Gegenwart kommen, desto voller wird die Welt der Menschenformen. Populationen leben in Afrika, Europa und Asien. Sie trennen sich, verändern sich und begegnen sich später wieder. Früher ordnete man viele Fossilien gern in eine saubere Reihe – schön übersichtlich, nur wahrscheinlich falsch. Heute sieht der Stammbaum eher wie ein Gebüsch aus. Manche Funde passen zu keiner Art ganz eindeutig, und selbst Fachleute beschriften dieselbe Schublade unterschiedlich. Das liegt nicht daran, dass die Evolution unordentlich gearbeitet hätte. Die Schubladen stammen von uns. Sicher ist: Mehrere Menschenformen leben lange gleichzeitig. Unsere Bühne wird jetzt ziemlich voll.
+
+
+E02_S11 · Szene 11 – Die Neandertaler
+Vor etwa 400.000 bis 40.000 Jahren
+
+Neandertaler sind keine unbeholfenen Vorstufen von uns – und keine Statisten, die nur auf unseren Auftritt warten. Hunderttausende Jahre leben sie in Europa und Westasien, stellen anspruchsvolle Werkzeuge her, nutzen Feuer und kümmern sich offenbar um verletzte oder kranke Gruppenmitglieder. Ihr kräftiger Körper passt gut zu kalten Bedingungen. Wer im eiszeitlichen Europa lebt, kann schließlich nicht einfach die Heizung höher drehen. Ihre Kulturen verändern sich über Zeit und Raum. Neandertaler sind ein eigener, erfolgreicher Menschenzweig. Und völlig getrennt von uns waren sie ebenfalls nicht. Davon tragen viele Menschen heute noch kleine Spuren im eigenen Erbgut.
+
+
+E02_S12 · Szene 12 – Denisova – eine Menschenlinie aus einer Schachtel
+Vor mehreren hunderttausend bis vor mindestens etwa 50.000 Jahren
+
+Manchmal passt eine ganze Menschenlinie in eine winzige Schachtel. Denisova-Menschen wurden zuerst durch DNA aus einem kleinen Fingerknochen erkannt – weniger Material, als man für ein ordentliches Puzzle erwarten würde. Lange kannten wir fast nur Zähne und Bruchstücke. Seit 2025 liefern alte Proteine und Erbgut aus Zahnstein einen größeren Hinweis: Auch der mehr als 146.000 Jahre alte Harbin-Schädel gehört sehr wahrscheinlich zu dieser Linie. Das Bild wird klarer, bleibt aber lückenhaft. Genetische Spuren zeigen, dass Denisova-Populationen weit in Asien lebten und anderen Menschenformen begegneten. Hier erzählt die DNA eindeutig mehr als die Knochenkiste.
+
+
+E02_S13 · Szene 13 – Homo sapiens trifft Verwandte
+Seit mindestens etwa 300.000 Jahren
+
+Auch unsere eigene Art erscheint nicht plötzlich an einem einzigen Geburtsort. Rund 300.000 Jahre alte Fossilien aus Marokko und weitere Funde aus Afrika zeigen ein Netzwerk verschiedener Populationen. Homo sapiens entsteht Schritt für Schritt – eher aus vielen verbundenen Punkten als aus einer einzigen Wiege. Später breiten sich Gruppen weiter aus. Doch die Welt ist nicht leer: Sie treffen auf Neandertaler und Denisova-Populationen. Manche gehen einander vielleicht aus dem Weg, manche konkurrieren, manche bekommen gemeinsame Kinder. Was genau geschah, verrät kein Fossil. Das Erbgut heutiger Menschen beweist jedoch: Einige dieser Linien haben sich vermischt. Unsere Familiengeschichte ist also nicht nur verzweigt. An manchen Stellen wachsen die Zweige wieder zusammen.
+
+
+E02_S14 · Szene 14 – Eine Menschheit
+Heute
+
+Unsere Geschichte ist verzweigt, voller Seitenwege und Begegnungen. Viele Menschenformen leben lange gleichzeitig. Einige verschwinden, andere hinterlassen Spuren in unserem Erbgut. Heute gibt es nur noch eine Menschenart: Homo sapiens. Unsere sichtbare Vielfalt ist real und wertvoll, doch sie teilt uns nicht in biologische Menschenrassen. Dafür sind wir viel zu eng miteinander verwandt – selbst wenn Familienfeiern gelegentlich einen anderen Eindruck vermitteln. Letztlich stammen wir alle aus afrikanischen Populationen. Deine Hand liegt wieder auf dem Zeitfelsen. Die Spurensuche endet hier – vorerst. Denn was Menschen später mit ihrer Welt machen, ist ein neues Kapitel. Und wie du dir denken kannst, wird auch dieses nicht gerade kurz.
+
+
+EPISODE 3 – Wie Menschen die Welt veränderten
+
+TEIL 1 – Vom Wandern zum Bleiben
+
+E03_S01 · Szene 01 – Noch einmal zurück
+Um 12.000 v. Chr.
+
+Gerade waren wir noch in der Gegenwart. Eine Menschheit – Milliarden Menschen, überall auf der Erde.
+
+Doch wie wurde aus kleinen, verstreuten Gruppen eine Spezies, die ganze Landschaften verändert?
+
+Dafür müssen wir noch einmal zurück. Nicht Millionen Jahre – diesmal genügen ungefähr vierzehntausend.
+
+Die letzte Eiszeit geht zu Ende. Wälder breiten sich aus, Flüsse verändern ihren Lauf, neue Lebensräume entstehen.
+
+Keine Städte, keine Felder, keine Straßen – und kein WLAN. Letzteres war vermutlich das kleinste Problem.
+
+Die Menschen, denen wir jetzt begegnen, unterscheiden sich körperlich kaum von uns. Aber sie leben in einer völlig anderen Welt.
+
+
+E03_S02 · Szene 02 – Leben ohne Acker
+Etwa 12.000 bis 10.000 v. Chr.
+
+Diese Menschen bauen kein Getreide an und halten keine Viehherden. Viele Gruppen wechseln im Laufe des Jahres ihren Aufenthaltsort.
+
+Ziellos umherirren müssen sie deshalb nicht. Sie kennen ihre Landschaft vermutlich besser, als wir heute den nächsten Supermarkt.
+
+Sie wissen, wann Früchte reifen, wo essbare Wurzeln wachsen und zu welcher Jahreszeit Tiere vorbeiziehen. Sie fischen, sammeln, jagen und verarbeiten Pflanzen, die wir wahrscheinlich nicht einmal als essbar erkennen würden.
+
+Und sie sind nicht allein: Hunde begleiten Menschen bereits lange vor der Landwirtschaft.
+
+Die Natur ist ihr Vorratsschrank – allerdings ohne Regale, Öffnungszeiten und Rückgaberecht.
+
+
+E03_S03 · Szene 03 – Steine für die Ewigkeit
+Göbekli Tepe, etwa 9.600 bis 8.200 v. Chr.
+
+Vor ungefähr elftausendfünfhundert Jahren geschieht im heutigen Südosten der Türkei etwas Erstaunliches.
+
+Menschen richten gewaltige Pfeiler aus Kalkstein auf. Manche wiegen mehrere Tonnen und sind mit Bildern von Füchsen, Schlangen, Wildschweinen und Vögeln verziert.
+
+Kräne gibt es nicht. Metallwerkzeuge auch nicht. Und selbst das Rad lässt noch auf sich warten.
+
+Warum die Menschen diese Anlagen errichten, wissen wir nicht genau. Vielleicht treffen sich hier verschiedene Gruppen zu Ritualen, Festen oder gemeinsamen Arbeiten.
+
+Sicher ist nur: Dafür müssen viele Menschen planen und zusammenarbeiten.
+
+Steinzeitlich bedeutet eben, dass die Werkzeuge aus Stein bestehen – nicht die Köpfe.
+
+
+E03_S04 · Szene 04 – Ein Ort bleibt
+Jericho, 9. bis 8. Jahrtausend v. Chr.
+
+Im Jordantal spendet eine kräftige Quelle das ganze Jahr über Wasser. Ein guter Platz, um wiederzukommen.
+
+Aus einem häufig besuchten Lager wird mit der Zeit eine dauerhafte Siedlung. Menschen errichten Häuser, legen Vorräte an und bauen schließlich sogar eine Mauer und einen mächtigen Turm.
+
+Ob die Mauer Feinde abhalten oder vor Hochwasser schützen soll, ist bis heute nicht sicher. Vielleicht erfüllt sie auch mehrere Aufgaben.
+
+Entscheidend ist etwas anderes: Die Menschen verlassen diesen Ort nicht mehr nach jeder Jahreszeit.
+
+Wer dauerhaft bleibt, baut stabiler, sammelt mehr Besitz – und bekommt feste Nachbarn.
+
+Damit beginnt eine völlig neue Form des Zusammenlebens. Einschließlich der vermutlich ebenso neuen Frage, wer schon wieder den Eingang zugestellt hat.
+
+
+E03_S05 · Szene 05 – Eine Ähre verändert sich
+Etwa 9.500 bis 8.000 v. Chr.
+
+Wildgetreide hat aus menschlicher Sicht eine ausgesprochen lästige Eigenschaft: Sobald die Körner reif sind, fallen sie zu Boden.
+
+Für die Pflanze ist das ausgezeichnet. Für jemanden, der die Körner einsammeln möchte, eher weniger.
+
+Manche Ähren halten ihre Körner jedoch länger fest. Genau diese lassen sich leichter ernten – und ihre Samen landen häufiger in der Nähe der Siedlungen oder werden gezielt ausgesät.
+
+Über viele Generationen verändern sich dadurch die Pflanzen. Die Ähren werden größer und verlieren ihre Körner nicht mehr so leicht.
+
+Niemand hat an einem bestimmten Morgen die Landwirtschaft erfunden.
+
+Aus Beobachten, Sammeln, Ausprobieren und Wiederholen wird ganz allmählich Ackerbau.
+
+
+E03_S06 · Szene 06 – Aus Jagd wird Herde
+Etwa 9.000 bis 7.000 v. Chr.
+
+Auch die ersten Nutztiere werden nicht von einem Tag auf den anderen zu Haustieren.
+
+Menschen beginnen, wilde Schafe und Ziegen zu beobachten, zusammenzuhalten und vor Raubtieren zu schützen. Sie entscheiden zunehmend, welche Tiere geschlachtet werden und welche sich fortpflanzen.
+
+Dadurch verändern sich über viele Generationen Körperbau und Verhalten der Tiere. Aus gejagten Wildtieren werden schließlich Herden.
+
+Das bringt Fleisch, Milch, Felle und später auch Arbeitskraft. Es bedeutet aber ebenso: Tiere müssen gefüttert, bewacht und davon überzeugt werden, ungefähr dort zu bleiben, wo man sie haben möchte.
+
+Bei Ziegen ist schon der letzte Punkt eine beachtliche Kulturleistung.
+
+
+E03_S07 · Szene 07 – Eine Idee entsteht immer wieder
+Über mehrere Jahrtausende
+
+Ackerbau und Tierhaltung entstehen nicht nur an einem einzigen Ort.
+
+In Vorderasien werden unter anderem Weizen und Gerste angebaut. In Ostasien Reis und Hirse. In Afrika Sorghum und verschiedene Hirsearten. In Mittelamerika verändert sich aus einem unscheinbaren Wildgras allmählich der Mais. Im Andenraum werden Kartoffeln und Quinoa kultiviert.
+
+Diese Entwicklungen beginnen zu unterschiedlichen Zeiten und verlaufen keineswegs überall gleich.
+
+Landwirtschaft ist also kein fertiges Erfindungspaket, das von einem genialen Urbauern verschickt wird.
+
+Menschen in verschiedenen Teilen der Erde beobachten Pflanzen und Tiere – und kommen unabhängig voneinander auf ähnliche Ideen.
+
+Offenbar lag die Landwirtschaft gewissermaßen mehrfach in der Luft. Der passende Ackerboden lag praktischerweise darunter.
+
+
+E03_S08 · Szene 08 – Leben Wand an Wand
+Çatalhöyük, etwa 7.400 bis 6.200 v. Chr.
+
+In Çatalhöyük stehen die Häuser so dicht beieinander, dass zwischen ihnen kaum Platz für Straßen bleibt.
+
+Die Menschen bewegen sich über die Flachdächer und steigen durch Öffnungen in ihre Häuser. Unten wird gekocht, gearbeitet und geschlafen. Wände sind bemalt, Vorräte werden gelagert und Handwerker stellen Werkzeuge, Gefäße und Schmuck her.
+
+Mehrere Tausend Menschen können hier zeitweise gleichzeitig gelebt haben. Çatalhöyük ist noch keine Stadt im späteren Sinn – aber auch längst kein kleines Dorf mehr.
+
+Das Zusammenleben wird dichter, arbeitsteiliger und komplizierter.
+
+Der Berufsverkehr verläuft über die Dächer. Wenigstens ist die Aussicht gut und die Abgasbelastung überschaubar.
+
+
+E03_S09 · Szene 09 – Der Preis des Bleibens
+Etwa 7.000 bis 3.500 v. Chr.
+
+Landwirtschaft kann auf derselben Fläche deutlich mehr Menschen ernähren. Dörfer wachsen, Vorräte werden größer und nicht mehr jeder muss den ganzen Tag Nahrung suchen.
+
+Doch das neue Leben hat Nebenwirkungen.
+
+Die Arbeit auf den Feldern ist anstrengend. Eine Ernährung mit wenigen Hauptpflanzen kann einseitig werden. Wo viele Menschen und Tiere dicht zusammenleben, verbreiten sich Krankheitserreger leichter.
+
+Und sobald Vorräte gelagert werden, entsteht eine neue Frage: Wem gehören sie eigentlich – und wer besitzt den Schlüssel?
+
+Unterschiede zwischen arm und reich werden sichtbarer. Wälder werden gerodet, Böden bearbeitet und Wasserläufe verändert.
+
+Aus kleinen Siedlungen entstehen schließlich größere Zentren.
+
+Dort warten bereits die nächsten Erfindungen: Städte, Schrift, Herrscher und Steuern.
+
+Irgendjemand musste ja auf die Idee kommen.
+
+
+TEIL 2 – Städte, Schrift und Macht
+
+E03_S10 · Szene 10 – Wer zählt eigentlich das ganze Getreide?
+Etwa 3.500 bis 3.200 v. Chr.
+
+Teil 1 endete vor einem großen Vorratsspeicher. Sieht erst einmal harmlos aus: jede Menge Getreide, sauber gestapelt. Aber dann kommt die entscheidende Frage: Wer zählt eigentlich das ganze Zeug?
+
+In einem kleinen Dorf weiß man vielleicht noch, wer drei Körbe Gerste gebracht hat. In einer wachsenden Stadt kommen ständig neue Lieferungen an. Ein Teil wird ausgegeben, ein Teil bleibt als Saatgut, und der Rest soll durch den Winter reichen.
+
+Wenn da jeder nur sagt: Wird schon stimmen, wird es schnell spannend.
+
+Also braucht man Maße, Regeln und Menschen, die den Überblick behalten. Aus Vorräten entsteht Verwaltung. Und plötzlich hat jemand einen ziemlich verantwortungsvollen Job – mit sehr vielen Körben.
+
+
+E03_S11 · Szene 11 – Nicht alle machen alles
+Spätes 4. Jahrtausend v. Chr.
+
+In einem Dorf stellen viele Familien einen großen Teil von dem selbst her, was sie brauchen. In einer Stadt wird das schwierig. Dafür sind es einfach zu viele Menschen und zu viele Aufgaben.
+
+Also teilen sie die Arbeit auf. Manche töpfern, andere weben Stoffe, bauen Häuser, bearbeiten Metall, steuern Boote oder kümmern sich um die Vorräte. Wer immer wieder dasselbe macht, sammelt Erfahrung und wird meistens ziemlich gut darin.
+
+Das hat allerdings einen Haken: Alle werden voneinander abhängig. Eine Weberin baut nicht nebenbei noch Gerste an. Und ein Töpfer kann seine Gefäße zwar bewundern – aufessen kann er sie nicht.
+
+Nahrung, Rohstoffe und fertige Waren müssen deshalb zuverlässig verteilt werden. Dafür reicht Zurufen bald nicht mehr aus.
+
+
+E03_S12 · Szene 12 – Wenn Zahlen zu Zeichen werden
+Etwa 3.300 bis 2.600 v. Chr.
+
+Und genau hier kommen kleine Tafeln aus feuchtem Ton ins Spiel. Um etwa 3.300 vor Christus beginnen Menschen im südlichen Mesopotamien, Zahlen und einfache Zeichen hineinzudrücken.
+
+Darauf stehen zunächst keine Heldengeschichten und auch keine Liebesbriefe. Es geht um Getreide, Tiere, Gefäße und Rationen. Wer etwas liefert oder bekommt, hinterlässt nun eine Spur, die länger hält als das Gedächtnis des Verwalters.
+
+Im Laufe der Jahrhunderte werden die Zeichen abstrakter. Ein Griffel drückt keilförmige Spuren in den Ton. Später lassen sich damit auch Namen, Sprache, Verträge und Geschichten festhalten.
+
+Die Schrift beginnt also nicht mit einem Bestseller. Eher mit einer ziemlich gründlichen Bestandsaufnahme.
+
+
+E03_S13 · Szene 13 – Die Macht der Liste
+Etwa 3.200 bis 2.900 v. Chr.
+
+Eine Liste wirkt erst einmal nicht besonders mächtig. Kein Schwert, keine Krone – nur ein Stück Ton. Trotzdem kann sie darüber entscheiden, wer Getreide bekommt und wer noch etwas liefern muss.
+
+Ein Schreiber hält die Menge fest. Ein Siegel zeigt, wer den Vorgang bestätigt. Auf einer weiteren Tafel steht vielleicht, welche Rationen Arbeiter erhalten.
+
+Das Entscheidende ist: Die Aufzeichnung kann noch geprüft werden, wenn längst nicht mehr alle Beteiligten im Raum sind. Da hilft dann auch kein: Aber ich hatte doch fünf Körbe abgeliefert.
+
+Wer Maße, Speicher und Listen kontrolliert, bekommt deshalb Einfluss. Die Tontafel wird zum Gedächtnis der Verwaltung – und dieses Gedächtnis hat erstaunlich wenig Humor.
+
+
+E03_S14 · Szene 14 – Eine Stadt aus Lehm und Wasser
+Uruk, um 3.200 v. Chr.
+
+Wir sind um 3.200 vor Christus im Süden Mesopotamiens, im Gebiet des heutigen Irak. Mesopotamien bedeutet Land zwischen den Flüssen – gemeint sind Euphrat und Tigris.
+
+Hier wächst Uruk, eine der größten bekannten Städte ihrer Zeit. Und Uruk ist nicht einfach nur ein Dorf mit sehr, sehr vielen Häusern.
+
+Kanäle bringen Wasser zu den Feldern und Waren in die Stadt. Bauern liefern Getreide, Boote transportieren Schilf und Holz, Werkstätten verarbeiten Rohstoffe. Dazwischen stehen große öffentliche und religiöse Bauten aus Lehmziegeln.
+
+Die Stadt braucht ihr Umland – und das Umland braucht Märkte und Handwerker. Uruk ist ein gewaltiges Netzwerk. Nur besteht dieses Netz hauptsächlich aus Wasserwegen, Schlamm und ziemlich vielen Körben.
+
+
+E03_S15 · Szene 15 – Wer entscheidet für die Stadt?
+Etwa 3.000 bis 2.700 v. Chr.
+
+Hier wird gearbeitet. Kanäle müssen gereinigt, Mauern gebaut und Vorräte geschützt werden. Die Stadt wird größer, und eine Frage wird immer wichtiger: Wer entscheidet denn jetzt eigentlich, wer was zu machen hat? Wer organisiert die ganze Arbeit?
+
+Wer hat das Sagen? Wer gibt die Anweisungen, und wer trägt die Ziegel?
+
+Große Haushalte, Tempel und Amtsträger beginnen, die Arbeit zu organisieren und zu verteilen. Nicht überall geschieht das gleich, und nicht sofort sitzt ein allmächtiger König auf dem Thron. Aber die ersten Chefs treten immer deutlicher hervor.
+
+Diese Herrscher lassen bauen, führen Kriege und präsentieren sich auch als Beschützer ihrer Stadt.
+
+Von nun an verändern Menschen nicht mehr nur Landschaften. Sie halten auch Besitz, Pflichten und Befehle schriftlich fest.
+
+
+TEIL 3 – Die Welt rückt zusammen
+
+E03_S16 · Szene 16 – Ein Segel macht die Welt kleiner
+Seit dem 3. Jahrtausend v. Chr.
+
+Die Stadt hat jetzt Vorräte, Werkstätten – und ziemlich schnell auch eine Wunschliste. Holz, Metalle, Gewürze und schöne Stoffe gibt es nämlich selten direkt vor der Haustür.
+
+Also werden Flüsse und Meere zu Verkehrswegen. Ein Segelschiff ist dabei so etwas wie ein Lastwagen mit sehr viel Wasser unter den Reifen: Es kann schwere Ladung viel weiter transportieren als ein Träger.
+
+Häfen wachsen, Händler knüpfen Kontakte, und ein Gegenstand kann durch viele Hände wandern, bevor er ankommt. Entfernung verschwindet nicht. Aber sie wird handelbar – wenn Wind, Wetter und Vertrauen mitspielen.
+
+
+E03_S17 · Szene 17 – Keine Straße, sondern ein Netz
+Etwa 2. Jahrhundert v. Chr. bis 15. Jahrhundert n. Chr.
+
+Auf der Karte sieht sie gern wie eine dicke Linie aus: die Seidenstraße. Tatsächlich war sie ein ganzes Netz aus Land- und Seewegen.
+
+Fast niemand reiste vom Mittelmeer bis nach China. Waren wurden weiterverkauft, umgeladen und manchmal so oft weitergereicht, dass sie unterwegs vermutlich mehr Besitzer hatten als ein heutiges Schulbuch.
+
+Mit Seide, Gewürzen oder Glas reisten auch Sprachen, Religionen und technische Ideen. Die Seidenstraße war also ungefähr so sehr eine einzelne Straße wie das Internet ein einzelnes Kabel.
+
+Entscheidend war das Netz – und die vielen Menschen dazwischen.
+
+
+E03_S18 · Szene 18 – Ein Blatt macht Karriere
+Über viele Jahrhunderte bis ins späte Mittelalter
+
+Eine Rolle Seide wirkt kostbar. Ein Blatt Papier eher nicht. Trotzdem verändert gerade dieses unscheinbare Blatt die Welt.
+
+Die Papierherstellung entwickelt sich in China und verbreitet sich über Jahrhunderte durch Asien, die arabischsprachige Welt und schließlich nach Europa. Auf Papier lassen sich Verträge, Rechenwege und Geschichten leichter speichern und transportieren.
+
+Dabei wird Wissen nicht einfach kopiert wie eine Datei. Menschen übersetzen, prüfen, ergänzen und bauen es um. Auch unsere Ziffern machen so eine Reise: Sie entstehen in Südasien und gelangen über arabischsprachige Gelehrte nach Europa.
+
+Ideen brauchen eben keinen Pass – aber Menschen, die sie verstehen.
+
+
+E03_S19 · Szene 19 – Unsichtbare Passagiere
+14. Jahrhundert n. Chr.
+
+Handelswege transportieren nicht nur das, was ordentlich in Säcken, Kisten oder Körben steckt. Mit Menschen, Tieren und Vorräten reisen auch Krankheitserreger – unsichtbar und ohne Zollkontrolle.
+
+Im 14. Jahrhundert breitet sich die Pest über viele Land- und Seewege aus. Der Erreger heißt Yersinia pestis. Hafenstädte und Handelsplätze werden zu Knotenpunkten einer Katastrophe, die große Teile Asiens, Nordafrikas und Europas trifft.
+
+Die Menschen kennen weder das Bakterium noch seine Übertragungswege. Sie erleben nur, wie schnell aus einer fernen Nachricht eine Gefahr vor der eigenen Tür wird.
+
+Vernetzung bringt Waren und Wissen. Sie teilt aber auch Risiken. Krankheitserreger brauchen eben keine Einladung – eine Reisemöglichkeit genügt.
+
+
+E03_S20 · Szene 20 – Ein Ozean wird zur Kreuzung
+Seit 1492
+
+1492 erreicht Christoph Kolumbus Inseln der Karibik. Entdeckt wird dabei allerdings nur aus europäischer Sicht: In Amerika leben seit Jahrtausenden Menschen mit eigenen Städten, Reichen und Handelsnetzen.
+
+Von nun an überqueren Schiffe regelmäßig den Atlantik. Mais, Kartoffeln und Tomaten reisen nach Osten. Pferde, Weizen und Zuckerrohr nach Westen. Mit ihnen wechseln auch Krankheitserreger die Kontinente.
+
+Das ist kein freundlicher Tausch unter Gleichberechtigten. Eroberung, Landraub, Zwangsarbeit und eingeschleppte Krankheiten zerstören viele indigene Gesellschaften und kosten unzählige Menschen das Leben.
+
+Die Welt rückt enger zusammen. Doch wer von dieser Verbindung profitiert, entscheidet immer häufiger die Macht.
+
+
+E03_S21 · Szene 21 – Menschen werden zur Ware gemacht
+16. bis 19. Jahrhundert
+
+Auf den neuen Atlantikrouten werden nun auch Menschen gegen ihren Willen transportiert. Europäische Händler und Kolonialmächte versklaven Afrikanerinnen und Afrikaner, verkaufen sie und verschleppen sie über den Ozean.
+
+Zwischen dem 16. und 19. Jahrhundert werden schätzungsweise rund 12,5 Millionen Menschen an Afrikas Küsten auf Schiffe gezwungen. Etwa 10,7 Millionen erreichen die andere Seite. Schon diese Differenz lässt die Gewalt der Überfahrt erahnen – und die Gewalt beginnt lange vor dem Hafen.
+
+Versklavte Menschen produzieren Zucker, Baumwolle und Tabak. Die Gewinne verbinden Plantagen, Häfen, Werkstätten, Banken und Käufer. In den Listen erscheinen Menschen dabei oft nur noch als Zahlen.
+
+Aber sie sind niemals bloß Fracht. Sie leisten Widerstand, fliehen, bewahren Wissen und Kultur und kämpfen für ihre Freiheit. Hinter jeder Zahl steht ein Mensch.
+
+
+TEIL 4 – Der Planet auf Schnellvorlauf
+
+E03_S22 · Szene 22 – Ein schwarzer Stein übernimmt die Schicht
+Seit dem späten 18. Jahrhundert
+
+Jahrtausendelang arbeiten Menschen vor allem mit Muskelkraft, Holz, Wind und Wasser. Dann bekommt ein schwarzer Stein einen erstaunlichen Job: Kohle.
+
+In ihr steckt Energie aus Pflanzen, die vor Millionen Jahren gewachsen sind. Dampfmaschinen verwandeln diese gespeicherte Energie nun in Bewegung. Pumpen, Webstühle und später ganze Fabriken laufen kräftiger und länger als menschliche Muskeln.
+
+Das ermöglicht mehr Waren, neue Berufe und gewaltige technische Sprünge. Gleichzeitig wachsen Bergwerke und Industriestädte. Viele Menschen arbeiten unter harten und gefährlichen Bedingungen.
+
+Die Maschine kennt schließlich keinen Feierabend. Sie braucht nur Brennstoff – und jemanden, der sie bedient.
+
+
+E03_S23 · Szene 23 – Die Landschaft bekommt einen Fahrplan
+19. Jahrhundert
+
+Die Dampfmaschine bleibt nicht lange in der Fabrik. Sie bekommt Räder.
+
+Eisenbahnen transportieren Menschen, Kohle und Waren schneller und in größeren Mengen. Fabriken erhalten Rohstoffe aus immer größerer Entfernung. Städte wachsen entlang der Strecken, und Lebensmittel erreichen Märkte, bevor sie unterwegs selbst Geschichte werden.
+
+Doch die Eisenbahn verändert mehr als Entfernungen. Fahrpläne verlangen gemeinsame Uhrzeiten. Aus „irgendwann am Vormittag“ wird plötzlich „Abfahrt 9 Uhr 17“.
+
+Die Landschaft bekommt Schienen, Bahnhöfe und einen neuen Takt. Entfernung verschwindet noch immer nicht. Aber sie bekommt jetzt ordentlich Termindruck.
+
+
+E03_S24 · Szene 24 – Die Nacht bekommt einen Schalter
+Seit dem späten 19. Jahrhundert
+
+Dann lernt Energie einen neuen Trick: Sie reist als elektrischer Strom.
+
+Kraftwerke erzeugen Elektrizität, Leitungen verteilen sie, und am anderen Ende genügt ein Schalter. Lampen erhellen Straßen und Wohnungen. Elektromotoren treiben Maschinen an. Später kommen Kühlschränke, Radios und eine beeindruckende Sammlung von Ladekabeln hinzu.
+
+Elektrizität ist allerdings keine Energiequelle. Sie transportiert Energie, die vorher irgendwo erzeugt werden muss – aus Kohle, Wasser, Wind, Sonne oder anderen Quellen.
+
+Die Steckdose verrät davon erstaunlich wenig. Sie macht Energie bequem verfügbar und versteckt gleichzeitig den größten Teil des Systems hinter der Wand.
+
+
+E03_S25 · Szene 25 – Brot aus Luft?
+Seit dem frühen 20. Jahrhundert
+
+Zu Beginn des 20. Jahrhunderts wird ausgerechnet die Luft zum Rohstoff. Sie besteht größtenteils aus Stickstoff – nur können Pflanzen diesen Stickstoff nicht direkt nutzen. Die Speisekammer ist also voll, aber abgeschlossen.
+
+Das Haber-Bosch-Verfahren knackt das Schloss. Unter hohem Druck und hoher Temperatur verbindet es Stickstoff mit Wasserstoff zu Ammoniak. Daraus lässt sich Dünger herstellen.
+
+Die Ernten steigen, und viel mehr Menschen können ernährt werden. Gleichzeitig braucht die Herstellung reichlich Energie. Gelangt zu viel Dünger auf Felder, können überschüssige Nährstoffe Böden, Grundwasser und Gewässer belasten.
+
+Mehr Nahrung ist eine gewaltige Möglichkeit. Aber auch dieser Fortschritt kommt nicht allein – er bringt Energiebedarf und neue Abhängigkeiten gleich mit.
+
+
+E03_S26 · Szene 26 – Der Brennstoff fährt mit
+20. Jahrhundert
+
+Die Kohle bekommt einen flüssigen Kollegen: Erdöl. Benzin und Diesel speichern viel Energie in wenig Gewicht – und der Brennstoff fährt praktischerweise im eigenen Tank mit.
+
+Verbrennungsmotoren bewegen Autos, Lastwagen, Schiffe und Flugzeuge. Menschen und Waren reisen schneller und weiter. Straßen, Vororte, Tankstellen und Lieferketten wachsen gleich mit.
+
+Das schafft neue Freiheit und verbindet Märkte. Gleichzeitig werden Städte und Wirtschaft vom Öl abhängig. Förderung, Raffinerien und Verkehr verändern Landschaften, und beim Verbrennen entsteht Kohlendioxid.
+
+Mobilität wird zum Alltag. Nur die Rechnung fährt nicht immer sichtbar auf dem Beifahrersitz mit.
+
+
+E03_S27 · Szene 27 – Ein Zimmer schrumpft in die Hosentasche
+Seit der Mitte des 20. Jahrhunderts
+
+Die ersten elektronischen Computer füllen ganze Räume. Sie rechnen beeindruckend schnell – jedenfalls für ihre Zeit – und benötigen Schränke voller Bauteile.
+
+Dann werden Transistoren und Mikrochips immer kleiner. Rechenleistung wandert in Büros, Wohnungen und schließlich in die Hosentasche. Ein Smartphone ist Kamera, Karte, Bibliothek, Briefkasten und gelegentlich sogar Telefon.
+
+Klein bedeutet allerdings nicht unabhängig. Hinter dem Gerät stehen Bergwerke, Fabriken, Unterseekabel, Funkmasten und Rechenzentren. Die digitale Welt wirkt schwerelos, hat aber ein ziemlich handfestes Hinterzimmer.
+
+Information reist nun beinahe sofort. Und menschliche Möglichkeiten beschleunigen noch einmal kräftig.
+
+
+E03_S28 · Szene 28 – Der Zeitfelsen fragt zurück
+Gegenwart
+
+Wir sind wieder am Zeitfelsen. Die rund vierzehntausend Jahre dieser Episode passen auf der großen Erdzeituhr in ungefähr 0,13 Sekunden.
+
+Und fast die gesamte industrielle Beschleunigung drängt sich in den allerletzten winzigen Bruchteil. Mit Kohle, Erdöl und Erdgas bewegen Menschen heute gewaltige Mengen an Energie, Waren und Informationen.
+
+Dabei verändern wir auch Stoffkreisläufe und Klima – allerdings nicht alle Menschen und Länder im gleichen Maß. Technik schafft Folgen, aber sie bleibt veränderbar. Energie kann anders erzeugt, verteilt und genutzt werden.
+
+Der Zeitfelsen verteilt deshalb keine Noten. Er stellt nur eine ziemlich große Frage: Wenn wir so viel verändern können – was wollen wir als Nächstes verändern?

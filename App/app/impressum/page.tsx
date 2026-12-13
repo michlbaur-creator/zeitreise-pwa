@@ -93,7 +93,8 @@ export default function ImprintPage() {
             <p>
               Teile der Texte, Grafiken und Illustrationen dieser App wurden mit
               Unterstützung generativer KI erstellt und anschließend
-              redaktionell geprüft.
+              redaktionell geprüft. Die Sprecheraufnahmen wurden mit einer
+              KI-Nachbildung meiner eigenen Stimme (Michael Baur) erzeugt.
             </p>
           </section>
 
